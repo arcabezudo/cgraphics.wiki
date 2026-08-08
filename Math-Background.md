@@ -1,10 +1,10 @@
-### Linear Algebra
+# Linear Algebra
 ***
 
 * Vectors (dot products, cross products..)
 * Matrices (matrix-matrix, matrix-vector mult.._
 
-### Vectors and Dot Products
+## Vectors and Dot Products
 ***
 
 * Length and direction are all that matter.
@@ -25,7 +25,7 @@ $$
 $$
 
 
-#### Vector Addition (cartesian method):
+### Vector Addition (cartesian method):
 Add the components of each vector
 
 $$\mathbf{C_x} = (A_x + B_x)$$
@@ -42,15 +42,14 @@ Other methods:
 * Translation Method
 <img width="710" height="533" alt="image" src="https://github.com/user-attachments/assets/a4f4a671-871e-41dc-a43e-7a6d5eec60a6" />
 
-#### Vector Multiplication:
+### Vector Multiplication:
 
 Two major multiplication methods for vectors
 * Dot/Scalar product
 * Cross/Vector product
-
 * Orthonormal bases and coordinate frames
 
-Dot(scalar) product
+#### Dot(scalar) product
 The dot product is commutative:
 
 $$
@@ -87,13 +86,13 @@ $$
 \right)
 $$
 
-## Vector Projection
+#### Projections
 
 Projecting vector $\mathbf{A}$ onto vector $\mathbf{B}$ means finding the part of $\mathbf{A}$ that points in the direction of $\mathbf{B}$.
 
 Think of it as the **shadow of $\mathbf{A}$ onto the direction of $\mathbf{B}$**.
 
-### Scalar Projection
+#### Scalar Projection
 
 The scalar projection tells you **how much** of $\mathbf{A}$ points in the direction of $\mathbf{B}$.
 
@@ -102,7 +101,7 @@ $$\mathrm{comp}_\mathbf{B}(\mathbf{A}) = |\mathbf{A}|\cos(\theta)$$
 
 where $\theta$ is the angle between $\mathbf{A}$ and $\mathbf{B}$.
 
-### Vector Projection
+#### Vector Projection
 
 The vector projection gives you the **actual vector** representing that portion of $\mathbf{A}$.
 
@@ -111,7 +110,7 @@ $$
 
 The resulting vector is parallel to $\mathbf{B}$.
 
-### In Simple Terms
+#### In Simple Terms
 
 - **Scalar projection** → how much of $\mathbf{A}$ points along $\mathbf{B}$
 - **Vector projection** → the actual vector pointing along $\mathbf{B}$
