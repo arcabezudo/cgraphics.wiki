@@ -114,7 +114,20 @@ where $\theta$ is the angle between $\mathbf{A}$ and $\mathbf{B}$.
 
 #### Vector Projection
 
-The vector projection gives you the **actual vector** representing that portion of $\mathbf{A}$.
+The vector projection gives you the **actual vector** representing that portion of $\mathbf{A}$.\
+It is a vector that points in the direction of $\mathbf{B}$ and has a length of 1.
+
+To get the vector projection we must.
+1. Get the scalar projection (_shown above)_.
+2. Find the unit vector in the direction of $\mathbf{B}$
+
+$$\hat{B} = \frac{B}{|B|}$$
+
+3. Multiply them
+* `Vector projection = scalar projection X unit direction vector`
+
+ multiply scalar project and the unit direction vector.
+Unit vector 
 
 
 $$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}$$
