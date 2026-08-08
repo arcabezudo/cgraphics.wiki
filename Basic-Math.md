@@ -87,4 +87,39 @@ $$
 \right)
 $$
 
+## Vector Projection
 
+Projecting vector $\mathbf{A}$ onto vector $\mathbf{B}$ means finding the part of $\mathbf{A}$ that points in the direction of $\mathbf{B}$.
+
+Think of it as the **shadow of $\mathbf{A}$ onto the direction of $\mathbf{B}$**.
+
+### Scalar Projection
+
+The scalar projection tells you **how much** of $\mathbf{A}$ points in the direction of $\mathbf{B}$.
+
+$$
+\operatorname{comp}_{\mathbf{B}}(\mathbf{A})
+=
+|\mathbf{A}|\cos(\theta)
+$$
+
+where $\theta$ is the angle between $\mathbf{A}$ and $\mathbf{B}$.
+
+### Vector Projection
+
+The vector projection gives you the **actual vector** representing that portion of $\mathbf{A}$.
+
+$$
+\operatorname{proj}_{\mathbf{B}}\mathbf{A}
+=
+\frac{\mathbf{A}\cdot\mathbf{B}}
+{|\mathbf{B}|^2}
+\mathbf{B}
+$$
+
+The resulting vector is parallel to $\mathbf{B}$.
+
+### In Simple Terms
+
+- **Scalar projection** → how much of $\mathbf{A}$ points along $\mathbf{B}$
+- **Vector projection** → the actual vector pointing along $\mathbf{B}$
