@@ -86,7 +86,7 @@ $$
 \right)
 $$
 
-#### Projections
+#### Projections ($\mathbf{A}$ on $\mathbf{B}$) 
 
 Projecting vector $\mathbf{A}$ onto vector $\mathbf{B}$ means finding the part of $\mathbf{A}$ that points in the direction of $\mathbf{B}$.
 
@@ -96,8 +96,19 @@ Think of it as the **shadow of $\mathbf{A}$ onto the direction of $\mathbf{B}$**
 
 The scalar projection tells you **how much** of $\mathbf{A}$ points in the direction of $\mathbf{B}$.
 
+We can think of it as wanting to know the length of $\mathbf{A}$ that lies in the direction of $\mathbf{B}$. To calculate that, we multiply the magnitude of $\mathbf{A}$, which is $|\mathbf{A}$|, by the cosine of the angle between $\mathbf{A}$ and $\mathbf{B}$, which is $(\cos(\theta))$.
 
-$$\mathrm{comp}_\mathbf{B}(\mathbf{A}) = |\mathbf{A}|\cos(\theta)$$
+The formula can be derived from the dot product:
+
+$$\mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos(\theta)$$
+
+$$\frac{\mathbf{A} \cdot \mathbf{B}}{|\mathbf{B}|} = \frac{|\mathbf{B}|\cos(\theta)}{|\mathbf{B}|}$$
+
+Thus:
+
+$$\mathrm{comp}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf{B}}{|\mathbf{B}|} = |\mathbf{A}|\cos(\theta)$$
+
+
 
 where $\theta$ is the angle between $\mathbf{A}$ and $\mathbf{B}$.
 
@@ -105,8 +116,8 @@ where $\theta$ is the angle between $\mathbf{A}$ and $\mathbf{B}$.
 
 The vector projection gives you the **actual vector** representing that portion of $\mathbf{A}$.
 
-$$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}
-$$
+
+$$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}$$
 
 The resulting vector is parallel to $\mathbf{B}$.
 
