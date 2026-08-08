@@ -1,5 +1,8 @@
 # Linear Algebra
 ***
+Motivation: Computer graphics simulate how the real world works. It is important to understand these math concepts. This is how the graphics pipeline represents it's geometry. Geometry is represented using vectors (usually vertex positions), and vector/matrix math is used to transform and manipulate that geometry. It is also used to calculate lightning. 
+
+ The cg pipleine is: vectors + matrices + geometry + projections + interpolation + shading.
 
 * Vectors (dot products, cross products..)
 * Matrices (matrix-matrix, matrix-vector mult.._
@@ -119,16 +122,16 @@ It is a vector that points in the direction of $\mathbf{B}$ and has a length of 
 
 To get the vector projection we must.
 1. Get the scalar projection (_shown above)_.
-2. Find the unit vector in the direction of $\mathbf{B}$
+2. Find the unit vector in the direction of $\mathbf{B}$. A unit vector has a length of 1.
 
 $$\hat{B} = \frac{B}{|B|}$$
 
 3. Multiply them
 * `Vector projection = scalar projection X unit direction vector`
 
- multiply scalar project and the unit direction vector.
-Unit vector 
+$$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \mathrm{comp}_\mathbf{B}(\mathbf{A}) \hat{B}$$
 
+$$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \left(\frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|}\right) \left(\frac{\mathbf {B}}{\|\mathbf {B}\|}\right)$$
 
 $$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}$$
 
