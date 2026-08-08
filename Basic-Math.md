@@ -54,8 +54,37 @@ Dot(scalar) product
 The dot product is commutative:
 
 $$
-\mathbf{a} \cdot \mathbf{b} = \mathbf{b} \cdot \mathbf{a}
+\mathbf{A} \cdot \mathbf{B} = \mathbf{B} \cdot \mathbf{A}
 $$
 
+Thus if you know the components, you can simply multiply:
+
+$$\mathbf{A} \cdot \mathbf{B} = \mathbf{A_x} \mathbf{B_x} + \mathbf{A_y}\mathbf{B_y}$$
+
+If the vectors are not aligned. We must multiply the magnitude by the angle between two vectors:
+
+$$
+\mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos(\theta)
+$$
+
+There are two formulas to calculate Angle between two vectors:
+
+$$
+\theta =
+\cos^{-1}
+\left(
+\frac{\mathbf{A}\cdot\mathbf{B}}
+{|\mathbf{A}||\mathbf{B}|}
+\right)
+$$
+
+$$
+\theta =
+\cos^{-1}
+\left(
+\frac{|\mathbf{A}+\mathbf{B}|^2 - |\mathbf{A}|^2 - |\mathbf{B}|^2}
+{2|\mathbf{A}||\mathbf{B}|}
+\right)
+$$
 
 
