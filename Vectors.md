@@ -19,7 +19,7 @@ $$
 $$
 
 
-### Vector Addition (cartesian method):
+## Vector Addition (cartesian method):
 Add the components of each vector
 
 $$\mathbf{C_x} = (A_x + B_x)$$
@@ -36,14 +36,14 @@ Other methods:
 * Translation Method
 <img width="710" height="533" alt="image" src="https://github.com/user-attachments/assets/a4f4a671-871e-41dc-a43e-7a6d5eec60a6" />
 
-### Vector Multiplication:
+## Vector Multiplication:
 
 Two major multiplication methods for vectors
 * Dot/Scalar product
 * Cross/Vector product
 * Orthonormal bases and coordinate frames
 
-#### Dot(scalar) product
+### Dot(scalar) product
 The dot product is commutative:
 
 $$
@@ -80,7 +80,7 @@ $$
 \right)
 $$
 
-#### Projections 
+### Projections 
 
 ($\mathbf{A}$ on $\mathbf{B}$) 
 
