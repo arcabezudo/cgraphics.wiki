@@ -6,9 +6,9 @@
 * Used to store offsets, displacements, locations.
 * Positions are not vectors
 
-Vector Notation Style:
-*  is usually written with an arrow and lower case character. $\vec{a}$
-* or in bold with a capital character. $\mathbf{A}$.
+**Vector Notation Style:**
+* is usually written with an arrow and lower case character. $\vec{a}$
+* or in bold with a capital character. $\mathbf{A}$ (_this wiki uses this notation style_)
 
 * Vector is usually given in component form. $\mathbf{A} = (A_x, A_y)$
 * the components specify how far right to go $\mathbf{A_x}$ and how far vertically $\mathbf{A_y}$
