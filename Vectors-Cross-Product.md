@@ -11,12 +11,12 @@ The idea of the cross product is the **area** of a parallelogram spanned by $\ma
     <td align="center">
       <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Cross-product-with-area.svg">
       <br>
-      <em>Figure 1: A raytraced scene with an area light.</em>
+      <em>Figure 1:</em>
     </td>
     <td align="center">
       <img src="https://www.sharetechnote.com/image/EngMath_Matrix_CrossProduct_01.png">
       <br>
-      <em>Figure 2: 3D rendered using cobalt.</em>
+      <em>Figure 2:</em>
     </td>
   </tr>
 </table>
