@@ -1,4 +1,4 @@
-cgraphics storage for my graphics projects. Wiki has my learnings of graphics programming.
+cgraphics storage for my graphics projects. Wiki has my learnings of graphics programming. This is not intended to provide a thorough explanation of cg. The wiki is used as notepad to aid in my journey of learning cg. 
 
 
 <table>
