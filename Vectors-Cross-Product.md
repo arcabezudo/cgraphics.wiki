@@ -50,8 +50,6 @@ $\text{scaling a vector, scales the whole cross product}$
 * $\mathbf{A} \times \left(\mathbf{KB}\right) = \mathbf{K}\left(\mathbf{A} \times \mathbf{B} \right)$
 
 
-
-
 #### Formula:
 
 
