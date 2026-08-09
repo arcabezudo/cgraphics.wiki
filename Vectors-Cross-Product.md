@@ -1,14 +1,19 @@
 #### Definition:
+
+The idea of the cross product is the **area** of a parallelogram spanned by $\mathbf{A} and \mathbf{B} $
+
 * cross product is orthogonal (at right angles **90°**  to each other) to two initial vectors
 * two vectors are orthogonal if their dot product is zero. This means they are perpendicular, even in higher-dimensional spaces.
 * useful in constructing coordinate systems (will get to later)
 
+![alt](https://upload.wikimedia.org/wikipedia/commons/5/5f/Cross-product-with-area.svg)
 
 $$\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $$
 
 $$
 |\mathbf{A} \times \mathbf{B}| = |\mathbf{A}||\mathbf{B}|\sin(\theta)
 $$
+
 
 
 
