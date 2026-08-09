@@ -7,7 +7,7 @@ Computer graphics simulate how the real world works. It is important to understa
 
 The graphics pipleline is: 
 
-$$\Large  \text{vectors + matrices + geometry + projections(matrix) + interpolation + shading.}$$
+$$\Large  \text{vectors + matrices + geometry + projections(matrix) + interpolation + shading}$$
 
 Basic math progression:
 
