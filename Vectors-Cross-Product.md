@@ -7,6 +7,7 @@ The idea of the cross product is the **area** of a parallelogram spanned by $\ma
 * useful in constructing coordinate systems (will get to later)
 
 ![alt](https://upload.wikimedia.org/wikipedia/commons/5/5f/Cross-product-with-area.svg)
+https://www.sharetechnote.com/image/EngMath_Matrix_CrossProduct_01.png
 
 $$\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $$
 
