@@ -9,6 +9,24 @@
 A vector is usually written as $\mathbf{A}$ or in bold.
 * Vector is usually given in component form. $\mathbf{A} = (A_x, A_y)$
 * the components specify how far right to go $\mathbf{A_x}$ and how far vertically $\mathbf{A_y}$
+* Vector can be shown as a column vector/matrix.
+
+$$\mathbf{A} =
+\begin{bmatrix}
+A_x \\
+A_y
+\end{bmatrix}
+$$
+
+* or as row vector called a transpose (important for when we get to matrix multiplication).
+
+$$\mathbf{A}^T =
+\begin{bmatrix}
+A_x & A_y
+\end{bmatrix}
+$$
+
+
 
 Magnitude is a vectors length\
 Magnitude written as: $|\mathbf{A}|$
