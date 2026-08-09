@@ -10,6 +10,7 @@
 * is usually written with an arrow and lower case character. $\vec{a}$
 * or in bold with a capital character. $\mathbf{A}$ (_this wiki uses this notation style_)
 
+**Vector Forms:**
 * Vector is usually given in component form. $\mathbf{A} = (A_x, A_y)$
 * the components specify how far right to go $\mathbf{A_x}$ and how far vertically $\mathbf{A_y}$
 * Vector can be shown as a column vector/matrix.
@@ -30,8 +31,7 @@ A_x & A_y
 $$
 
 
-
-Magnitude is a vectors length\
+**Magnitude** is a vectors length\
 Magnitude written as: $|\mathbf{A}|$
 * The formula to find a vectors magnitude is the Pythagorean theorem
 
