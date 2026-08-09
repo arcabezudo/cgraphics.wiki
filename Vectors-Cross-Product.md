@@ -66,8 +66,9 @@ $$\mathbf{A} \times \mathbf{B} =
 A_x & A_y & A_z \\
 B_x & B_y & B_z
 \end{vmatrix} =
-\begin{vmatrix} 
+\begin{pmatrix} 
 A_yB_z - A_zB_y \\
 A_zB_x - A_xB_z \\
-\end{vmatrix}$$
+A_xB_y - A_yB_x
+\end{pmatrix}$$
 
