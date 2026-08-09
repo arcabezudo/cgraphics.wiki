@@ -37,7 +37,7 @@ $\mathbf{Z} \times \mathbf{Y} = \mathbf{-X}$
 
 $\mathbf{X} \times \mathbf{Z} = \mathbf{-Y}$
 
-
+$\text{cross product equals cross product flipped with first term negative}$
 $\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $
 
 $\text{cross product of vector with itself is zero}$
