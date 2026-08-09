@@ -40,7 +40,10 @@ $\mathbf{X} \times \mathbf{Z} = \mathbf{-Y}$
 
 $\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $
 
+$\text cross product of vector with itself is zero$
+
 $\mathbf{A} \times \mathbf{A} = \mathbf{0} $
+
 
 $\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} + \mathbf{A} \times \mathbf{C}$
 
