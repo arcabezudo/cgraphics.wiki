@@ -6,7 +6,10 @@
 * Used to store offsets, displacements, locations.
 * Positions are not vectors
 
-A vector is usually written as $\mathbf{A}$ or in bold.
+Vector Notation Style:
+*  is usually written with an arrow and lower case character. $\vec{a}$
+* or in bold with a capital character. $\mathbf{A}$.
+
 * Vector is usually given in component form. $\mathbf{A} = (A_x, A_y)$
 * the components specify how far right to go $\mathbf{A_x}$ and how far vertically $\mathbf{A_y}$
 * Vector can be shown as a column vector/matrix.
