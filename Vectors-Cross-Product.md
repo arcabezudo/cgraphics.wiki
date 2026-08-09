@@ -73,13 +73,11 @@ A_zB_x - A_xB_z \\
 A_xB_y - A_yB_x
 \end{pmatrix}$$
 
-**matrix-vector multiplication:**\
-notation:\
-special convention for turning a vector into matrix representing cross product, $[\vec A]_\times$
+**matrix-vector multiplication:** 
 
-build a special skew-symmetric matrix from $\mathbf{A}$
-
-So we can state that the cross product of $\mathbf{A}$ \times \mathbf{B} = [\vec A]_\times\mathbf{B}$
+_notation:_
+* special convention for turning a vector into matrix representing cross product, $$[\vec A]_\times$$
+* this states that we should build a special **skew-symmetric matrix** from $\mathbf{A}$
 
 $$
 [\vec A]_\times =
@@ -90,12 +88,25 @@ A_z & 0 & -A_x \\
 \end{pmatrix}
 $$
 
+
+Now we can state that the cross product of $\mathbf{A} \times \mathbf{B} = [\vec A]_\times \mathbf{B}$
+
 $$
-[\vec A]_\times =
+[\vec A]_\times \mathbf{B} =
 \begin{pmatrix}
 0 & -A_z & A_y \\
 A_z & 0 & -A_x \\
 -A_y & A_x & 0
 \end{pmatrix}
+\begin{pmatrix}
+B_x \\
+B_y \\
+B_z
+\end{pmatrix} =
+\begin{pmatrix} 
+A_yB_z - A_zB_y \\
+A_zB_x - A_xB_z \\
+A_xB_y - A_yB_x
+\end{pmatrix}$$
 $$
 
