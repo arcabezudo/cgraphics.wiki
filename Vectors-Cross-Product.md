@@ -21,9 +21,36 @@ The idea of the cross product is the **area** of a parallelogram spanned by $\ma
   </tr>
 </table>
 
+#### Properties:
+
+$\mathbf{X} \times \mathbf{Y} = \mathbf{Z}$ 
+
+$\mathbf{Y} \times \mathbf{Z} = \mathbf{X}$ 
+
+$\mathbf{Z} \times \mathbf{X} = \mathbf{Y}$
+
+_Flip the axis and you get the negative (see: Figure 1)_
+
+$\mathbf{Y} \times \mathbf{X} = \mathbf{-Z}$
+
+$\mathbf{Z} \times \mathbf{Y} = \mathbf{-X}$
+
+$\mathbf{X} \times \mathbf{Z} = \mathbf{-Y}$
+
+
+$\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $
+
+$\mathbf{A} \times \mathbf{A} = \mathbf{0} $
+
+$\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} + \mathbf{A} \times \mathbf{C}$
+
+$\mathbf{A} \times \left(\mathbf{KB}\right) = \mathbf{K}\left(\mathbf{A} \times \mathbf{B} \right)$
+
+
+
+
 #### Formula:
 
-$$\mathbf{A} \times \mathbf{B} = \mathbf{-B} \times \mathbf{A} $$
 
 $$
 |\mathbf{A} \times \mathbf{B}| = |\mathbf{A}||\mathbf{B}|\sin(\theta)
