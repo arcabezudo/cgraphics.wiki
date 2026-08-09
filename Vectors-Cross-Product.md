@@ -50,15 +50,16 @@ $\text{scaling a vector, scales the whole cross product}$
 * $\mathbf{A} \times \left(\mathbf{KB}\right) = \mathbf{K}\left(\mathbf{A} \times \mathbf{B} \right)$
 
 
-#### Formula:
+#### Formulas:
 
+**Magnitude** of cross product:
+* Tells you how long the resulting vector is, but not the direction it points.
 
 $$
 |\mathbf{A} \times \mathbf{B}| = |\mathbf{A}||\mathbf{B}|\sin(\theta)
 $$
 
-
-
+**Component** formula gives you a vector:
 
 $$\mathbf{A} \times \mathbf{B} = 
 \begin{vmatrix} 
@@ -71,4 +72,30 @@ A_yB_z - A_zB_y \\
 A_zB_x - A_xB_z \\
 A_xB_y - A_yB_x
 \end{pmatrix}$$
+
+**matrix-vector multiplication:**\
+notation:\
+special convention for turning a vector into matrix representing cross product, $[\vec A]_\times$
+
+build a special skew-symmetric matrix from $\mathbf{A}$
+
+So we can state that the cross product of $\mathbf{A}$ \times \mathbf{B} = [\vec A]_\times\mathbf{B}$
+
+$$
+[\vec A]_\times =
+\begin{pmatrix}
+0 & -A_z & A_y \\
+A_z & 0 & -A_x \\
+-A_y & A_x & 0
+\end{pmatrix}
+$$
+
+$$
+[\vec A]_\times =
+\begin{pmatrix}
+0 & -A_z & A_y \\
+A_z & 0 & -A_x \\
+-A_y & A_x & 0
+\end{pmatrix}
+$$
 
