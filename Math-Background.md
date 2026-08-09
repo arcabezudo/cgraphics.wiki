@@ -89,7 +89,9 @@ $$
 \right)
 $$
 
-#### Projections ($\mathbf{A}$ on $\mathbf{B}$) 
+#### Projections 
+
+($\mathbf{A}$ on $\mathbf{B}$) 
 
 Projecting vector $\mathbf{A}$ onto vector $\mathbf{B}$ means finding the part of $\mathbf{A}$ that points in the direction of $\mathbf{B}$.
 
