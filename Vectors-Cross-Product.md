@@ -14,7 +14,7 @@ The idea of the cross product is the **area** of a parallelogram spanned by $\ma
       <em>Figure 1:</em>
     </td>
     <td align="center">
-      <img src="https://www.sharetechnote.com/image/EngMath_Matrix_CrossProduct_01.png">
+      <img src="https://www.sharetechnote.com/image/EngMath_Matrix_CrossProduct_01.png" width="480">
       <br>
       <em>Figure 2:</em>
     </td>
