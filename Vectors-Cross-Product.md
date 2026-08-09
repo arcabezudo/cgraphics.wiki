@@ -65,4 +65,9 @@ $$\mathbf{A} \times \mathbf{B} =
 \mathbf{i} & \mathbf{j} & \mathbf{k} \\
 A_x & A_y & A_z \\
 B_x & B_y & B_z
-\end{vmatrix} $$
+\end{vmatrix} =
+\begin{vmatrix} 
+A_yB_z - A_zB_y \\
+A_zB_x - A_xB_z \\
+\end{vmatrix}$$
+
