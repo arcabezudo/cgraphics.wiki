@@ -1,4 +1,4 @@
-#### Definitions:
+### Definitions:
 
 _Coordinate System_ - is the mathematical convention of assigning coordinates to points. \
 _Coordinate Frame_ - a specific origin and basis/directions/axes that defines the coordinate system in a particular space.
