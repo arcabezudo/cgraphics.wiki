@@ -5,9 +5,15 @@ _Coordinate Frame_ - a specific origin and basis/directions/axes that defines th
 
 _Orthonormal Basis Frame:_
 * _Basis_ - a set of vectors that can describe any vector in the space
-* _Ortho_ - means perpendicular. 
+* _Ortho_ - means perpendicular.  
+
+$$\hat{\mathbf{x}}  \hat{\mathbf{y}} = 0$$
+$$\hat{\mathbf{y}}  \hat{\mathbf{z}} = 0$$
+$$\hat{\mathbf{z}}  \hat{\mathbf{x}} = 0$$
+
 * _Normal_ - unit length. each basis vector has a unit length  of 1
 
+$$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
 
 Orthonormal coordinate frames can be used to represent many things. For example:
 * World coordinate frame — origin and X/Y/Z axes defining the world.
