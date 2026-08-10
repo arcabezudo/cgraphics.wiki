@@ -1,5 +1,5 @@
 01 - [3D Graphics Pipeline](3D-Graphics-Pipeline)\
 02 - [Math Background](Math-Background)\
 03 - [Vectors](Vectors)\
-04 - [Vectors Cross Product](Vectors-Cross-Product)
+04 - [Vectors Cross Product](Vectors-Cross-Product)\
 05 - [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basis-Frames)
