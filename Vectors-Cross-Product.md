@@ -67,6 +67,11 @@ $$\mathbf{A} \times \mathbf{B} =
 A_x & A_y & A_z \\
 B_x & B_y & B_z
 \end{vmatrix} =
+\begin{array}{c}
+A_x\hat{\mathbf{x}} + A_y\hat{\mathbf{y}} + A_z\hat{\mathbf{z}} \\
+\times \\
+B_x\hat{\mathbf{x}} + B_y\hat{\mathbf{y}} + B_z\hat{\mathbf{z}}
+\end{array} =
 \begin{pmatrix} 
 A_yB_z - A_zB_y \\
 A_zB_x - A_xB_z \\
