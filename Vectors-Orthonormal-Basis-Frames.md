@@ -1,0 +1,17 @@
+#### Definitions:
+
+_Coordinate System_ - is the mathematical convention of assigning coordinates to points. \
+_Coordinate Frame_ - a specific origin and basis/directions/axes that defines the coordinate system in a particular space.
+
+_Orthonormal Basis Frame:_
+* _Basis_ - a set of vectors that can describe any vector in the space
+* _Ortho_ - means perpendicular. 
+* _Normal_ - unit length. each basis vector has a unit length  of 1
+
+
+Orthonormal coordinate frames can be used to represent many things. For example:
+* World coordinate frame — origin and X/Y/Z axes defining the world.
+* Camera coordinate frame — origin and axes attached to the camera.
+* Object/local coordinate frame — origin and axes attached to an object.
+
+
