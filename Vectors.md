@@ -119,7 +119,7 @@ The formula can be derived from the dot product:
 
 $$\mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos(\theta)$$
 
-$$\frac{\mathbf{A} \cdot \mathbf{B}}{|\mathbf{B}|} = \frac{|\mathbf{B}|\cos(\theta)}{|\mathbf{B}|}$$
+$$\frac{\mathbf{A} \cdot \mathbf{B}}{|\mathbf{B}|} = \frac{|\mathbf{A}||\mathbf{B}|\cos(\theta)}{|\mathbf{B}|}$$
 
 Thus:
 
