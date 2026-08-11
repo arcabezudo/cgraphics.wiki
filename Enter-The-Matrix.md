@@ -37,7 +37,7 @@ $$\Large  \text{number of columns in } M_1  == \text{number of rows in } M_2$$
 
 
 $$
-\Large \text{THUS} \qquad
+\text{THUS} \qquad
 \begin{pmatrix} 
 A \qquad B \qquad C \qquad D \\
 E \qquad F \qquad G \qquad H
