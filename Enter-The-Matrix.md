@@ -82,6 +82,26 @@ $$
 
 #### Matrix-Vector Multiplication
 
+* key for transforming points(vectors)
+
+* construct vectors as a column matrix: 
+
+$$\text{m number of rows x 1 column}  (mx1)$$
+
+* Example 1: 2D reflection about y-axis.
+
+$$\begin{pmatrix} 
+-1 \qquad 0 \\
+0 \qquad 1 \\
+\end{pmatrix}
+\begin{pmatrix} 
+X \qquad Y \\
+\end{pmatrix} =
+\begin{pmatrix} 
+-X \qquad Y \\
+\end{pmatrix}
+$$
+
 
 #### Transpose Matrix
 
