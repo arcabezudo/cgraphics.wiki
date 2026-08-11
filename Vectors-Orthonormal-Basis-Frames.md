@@ -13,7 +13,7 @@ $$\hat{\mathbf{x}} \cdot \hat{\mathbf{y}} = \hat{\mathbf{y}} \cdot \hat{\mathbf{
 
 $$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
 
-A vector can be written as the sum of it's projections onto unit basis vectors $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}} $ \
+A vector can be written as the sum of it's projections onto unit basis vectors $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}}$
 
 Thus if we remember that vector projection formula we can derive that vector:
 
