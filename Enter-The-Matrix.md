@@ -31,6 +31,20 @@ E \qquad F
 \end{pmatrix}
 $$
 
+* In order to multiply two matrices, the number of columns in matrix one, must equal the number of rows in matrix two.
+
+$$\begin{pmatrix} 
+A \qquad B \qquad C \qquad D \\
+E \qquad F \qquad G \qquad H
+\end{pmatrix} 
+\begin{pmatrix} 
+I \qquad J \\
+K \qquad L \\
+M \qquad N
+\end{pmatrix}
+$$
+
+NOT LEGAL!
 
 $$\begin{pmatrix} 
 1 \qquad 3 \\
