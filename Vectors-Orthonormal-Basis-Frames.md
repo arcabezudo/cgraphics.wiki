@@ -13,8 +13,7 @@ $$\hat{\mathbf{x}} \cdot \hat{\mathbf{y}} = \hat{\mathbf{y}} \cdot \hat{\mathbf{
 
 $$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
 
-can be written as the sum of it's projections on x, y, z. 
-
+A vector can be written as the sum of it's projections onto unit basis vectors $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}} $
 Let's remember that vector projection is:
 
 $$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}$$
