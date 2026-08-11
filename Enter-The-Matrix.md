@@ -31,7 +31,10 @@ E \qquad F
 \end{pmatrix}
 $$
 
-* In order to multiply two matrices, the number of columns in matrix one, must equal the number of rows in matrix two.
+* **Rule** to multiply two matrices
+
+$$\Large  \text{number of columns in } M_1  == \text{number of rows in } M_2$$
+
 
 $$\begin{pmatrix} 
 A \qquad B \qquad C \qquad D \\
