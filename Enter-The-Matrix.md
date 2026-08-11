@@ -1,4 +1,4 @@
-## ## Matrices 
+## Matrices 
 
 Can be used to transform points (vectors)
 
