@@ -91,14 +91,14 @@ $$\text{m number of rows x 1 column}  (mx1)$$
 * Example 1: 2D reflection about y-axis.
 
 $$\begin{pmatrix} 
--1 \qquad 0 \\
-0 \qquad 1 \\
+-1 \quad 0 \\
+0 \quad 1 \\
 \end{pmatrix}
 \begin{pmatrix} 
-X \qquad Y \\
+X \quad Y \\
 \end{pmatrix} =
 \begin{pmatrix} 
--X \qquad Y \\
+-X \quad Y \\
 \end{pmatrix}
 $$
 
