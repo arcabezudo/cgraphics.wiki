@@ -32,16 +32,9 @@ S_x \quad 0 \\
 \end{bmatrix}
 $$
 
-Formula/Transform Matrix for scale inverse:
+Each coordinate is multiplied by the corresponding scale factor.
 
-$$\mathbf{S^{-1}} =
-\begin{bmatrix}
-S^{-1}_x \qquad 0 \\
-0 \qquad S^{-1}_y
-\end{bmatrix}
-$$
-
-$$ Scale\mathbf{(S_x,S_y)} =
+$$ Scale\mathbf{(S_x,S_y,S_z)} =
 \begin{bmatrix}
 S_x \quad 0 \quad 0 \\
 0 \quad S_y \quad 0 \\
@@ -56,6 +49,15 @@ Z
 S_x X \\
 S_y Y \\
 S_z Z
+\end{bmatrix}
+$$
+
+Formula/Transform Matrix for scale inverse:
+
+$$\mathbf{S^{-1}} =
+\begin{bmatrix}
+S^{-1}_x \qquad 0 \\
+0 \qquad S^{-1}_y
 \end{bmatrix}
 $$
 
