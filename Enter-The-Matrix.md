@@ -16,6 +16,23 @@ Operations on a Matrix:
 * Matrix-Matrix Multiplication
 
 $$\begin{pmatrix} 
+A \qquad B \\
+C \qquad D \\
+E \qquad F
+\end{pmatrix} 
+\begin{pmatrix} 
+3 \qquad 6 \qquad 9 \qquad 4 \\
+2 \qquad 7 \qquad 8 \qquad 3
+\end{pmatrix} =
+\begin{pmatrix} 
+3A+2B \qquad 6A+7B \qquad 9A+8B \qquad 4A+3B  \\
+3C+2D \qquad 6C+7D \qquad 9C+8D \qquad 4C+3D \\
+3E+2F \qquad 6E+7F \qquad 9E+8F \qquad 4E+3F
+\end{pmatrix}
+$$
+
+
+$$\begin{pmatrix} 
 1 \qquad 3 \\
 5 \qquad 2 \\
 0 \qquad 4
