@@ -30,3 +30,7 @@ Orthonormal coordinate frames can be used to represent many things. For example:
 
 ## Constructing Coordinate Frames
 
+**Why?** Imagine you have vector $\mathbf{A}$ that represents the viewing direction. You want to construct an orthonormal basis from that vector. Let's say for instance a camera coordinate frame. You'll need a second vector.
+
+$$\mathbf{W} = \frac mathbf{A}\ |\mathbf{A}|$$   
+
