@@ -44,3 +44,6 @@ $$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
 $$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B} \times \mathbf{W}|}$$
 
+3. Find $\mathbf{V}$
+
+$$\mathbf{V} = \mathbf{W} \times \mathbf{U}$$
