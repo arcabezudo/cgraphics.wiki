@@ -32,5 +32,13 @@ Orthonormal coordinate frames can be used to represent many things. For example:
 
 **Why?** Imagine you have vector $\mathbf{A}$ that represents the viewing direction. You want to construct an orthonormal basis from that vector. Let's say for instance a camera coordinate frame. You'll need a second vector.
 
-$$\mathbf{W} = \frac mathbf{A}\ |\mathbf{A}|$$   
+We can accomplish this by associating a vector, $\mathbf{W}$ with $\mathbf{A}, and $\mathbf{V} with $\mathbf{B}
+* $\mathbf{W} and $\mathbf{U}$ are not orthogonal or unit norm.
+* We need to find a third Vector, $\mathbf{U}$
+
+1. Find $\mathbf{W}$
+
+$$\mathbf{W} = \frac{mathbf{A}}{|\mathbf{A}|}$$
+
+2. Find $\mathbf{U}    
 
