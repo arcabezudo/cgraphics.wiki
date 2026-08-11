@@ -13,6 +13,8 @@ $$\hat{\mathbf{x}} \cdot \hat{\mathbf{y}} = \hat{\mathbf{y}} \cdot \hat{\mathbf{
 
 $$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
 
+$$\mathbf{p} = \left (\mathbf{p} \cdot \mathbf{u} \right)\mathbf{u} + \left(\mathbf{p} \cdot \mathbf{v}\right)\mathbf{v} + \left(\mathbf{p} \cdot \mathbf{w}\right)\mathbf{w}$$
+
 Orthonormal coordinate frames can be used to represent many things. For example:
 * World coordinate frame — origin and X/Y/Z axes defining the world.
 * Camera coordinate frame — origin and axes attached to the camera.
