@@ -11,7 +11,7 @@ $$\hat{\mathbf{x}} \cdot \hat{\mathbf{y}} = \hat{\mathbf{y}} \cdot \hat{\mathbf{
 
 * _Normal_ - unit length. each basis vector has a unit length  of 1
 
-$$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
+$$\hat{\mathbf{x}} = \hat{\mathbf{y}} = \hat{\mathbf{z}} = 1$$
 
 can be written as the sum of it's projections on x, y, z. 
 
