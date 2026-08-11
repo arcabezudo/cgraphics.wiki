@@ -28,22 +28,30 @@ Orthonormal coordinate frames can be used to represent many things. For example:
 * Camera coordinate frame — origin and axes attached to the camera.
 * Object/local coordinate frame — origin and axes attached to an object.
 
-## Constructing Coordinate Frames
+## Constructing an Orthonormal Coordinate Frames
 
-**Why?** Imagine you have vector $\mathbf{A}$ that represents the viewing direction. You want to construct an orthonormal basis from that vector. Let's say for instance a camera coordinate frame. You'll need a second vector.
+**Why?** Imagine you know one direction vector $\mathbf{A}$. We want to construct a complete 3D coordinate frame around it.
 
-We can accomplish this by associating a vector, $\mathbf{W}$ with $\mathbf{A}$, and $\mathbf{V}$ with $\mathbf{B}$
+For example a camera has a viewing direction, but a viewing direction alone does not tell us how the camera is rotated around that direction. You'll need a second vector that represents a preferred up direction.
+
+Given:
+* $\mathbf{A}$ -- the primary direction (e.g. viewing direction)
+* $\mathbf{B}$ -- the reference direction (e.g world up)
+* $\mathbf{A} and \mathbf{B}$ are neither orthogonal nor unit norm.
+
+We can accomplish this by constructing three mutually perpendicular unit vectors: $\mathbf{W}, \mathbf{U}, and $\mathbf{V}$
+
 * $\mathbf{W}$ and $\mathbf{U}$ are not orthogonal or unit norm.
 * We need to find a third Vector, $\mathbf{U}$
 
-1. Find $\mathbf{W}$
+1. Normalize the primary direction by turning $\mathbf{A}$ into a unit vector:
 
 $$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
-2. Find $\mathbf{U}$
+2. Construct the perpendicular direction. Find $\mathbf{U}$
 
 $$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B} \times \mathbf{W}|}$$
 
-3. Find $\mathbf{V}$
+3. Construct the final direction, Find $\mathbf{V}$
 
 $$\mathbf{V} = \mathbf{W} \times \mathbf{U}$$
