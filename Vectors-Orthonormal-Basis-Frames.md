@@ -40,5 +40,7 @@ We can accomplish this by associating a vector, $\mathbf{W}$ with $\mathbf{A}, a
 
 $$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
-2. Find $\mathbf{U}    
+2. Find $\mathbf{U}$
+
+$$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B}| \times \mathbf{W}}$$
 
