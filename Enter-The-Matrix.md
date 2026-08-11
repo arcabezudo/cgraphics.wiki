@@ -21,13 +21,13 @@ $$\begin{pmatrix}
 0 \qquad 4
 \end{pmatrix}
 \begin{pmatrix} 
-\color{red}3 \qquad \color{blue}6 \qquad \color{green}9 \qquad \color{yellow}4 \\
-\color{red}2 \qquad \color{blue}7 \qquad \color{green}8 \qquad \color{yellow}3
+\color{red}3 \qquad \color{blue}6 \qquad \color{green}9 \qquad \color{purple}4 \\
+\color{red}2 \qquad \color{blue}7 \qquad \color{green}8 \qquad \color{purple}3
 \end{pmatrix} =
 \begin{pmatrix} 
-\color{red}9 \qquad \color{blue}27 \qquad \color{green}33 \qquad \color{yellow}13  \\
-\color{red}19 \qquad \color{blue}44 \qquad \color{green}61 \qquad \color{yellow}26 \\
-\color{red}8 \qquad \color{blue}28 \qquad \color{green}32 \qquad \color{yellow}12
+\color{red}9 \qquad \color{blue}27 \qquad \color{green}33 \qquad \color{purple}13  \\
+\color{red}19 \qquad \color{blue}44 \qquad \color{green}61 \qquad \color{purple}26 \\
+\color{red}8 \qquad \color{blue}28 \qquad \color{green}32 \qquad \color{purple}12
 \end{pmatrix}
 $$
 
