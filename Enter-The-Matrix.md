@@ -36,7 +36,9 @@ $$
 $$\Large  \text{number of columns in } M_1  == \text{number of rows in } M_2$$
 
 
-$$\begin{pmatrix} 
+$$
+\Large \text{THUS} \qquad
+\begin{pmatrix} 
 A \qquad B \qquad C \qquad D \\
 E \qquad F \qquad G \qquad H
 \end{pmatrix} 
@@ -45,9 +47,8 @@ I \qquad J \\
 K \qquad L \\
 M \qquad N
 \end{pmatrix}
+\qquad \text{NOT LEGAL!!}
 $$
-
-NOT LEGAL!
 
 $$\begin{pmatrix} 
 1 \qquad 3 \\
