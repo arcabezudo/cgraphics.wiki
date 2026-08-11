@@ -103,7 +103,7 @@ Y
 Y
 \end{pmatrix}
 $$
-
+![alt](https://www.math-only-math.com/images/reflection-in-y-axis.png)
 
 #### Transpose Matrix
 
