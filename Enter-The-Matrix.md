@@ -144,6 +144,20 @@ $$\mathbf{(AB)}^\top = \mathbf{B}^\top \mathbf{A}^\top $$
 
 #### Identity Matrix and Inverses
 
+* Has 1's along it's main diagonal, Zero's elsewhere
+
+$$
+\mathbf{I}_3 =
+\begin{bmatrix}
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1
+\end{bmatrix}
+$$
+
+* Properties:
+   *  $\mathbf{MM^(-1) = M^(-1) A = I}$
+   *  $\mathbf{(M_1M_2)^(-1) = M_2^(-1) M_1^(-1)}$
 
 #### Vector Multiplication in Matrix Form
 
