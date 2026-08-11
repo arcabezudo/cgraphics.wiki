@@ -160,7 +160,7 @@ A_x \\
 A_y \\
 A_z 
 \end{pmatrix} =
-\mathbf{A_xB_x} + \mathbf{A_yB_y} + mathbf{A_zB_z}
+\mathbf{(A_x B_x + A_y B_y + A_z B_z)}
 $$
 
 
