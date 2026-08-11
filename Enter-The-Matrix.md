@@ -111,6 +111,43 @@ $$
 
 #### Transpose Matrix
 
+### Transpose
+
+The **transpose** of a matrix swaps its rows and columns.
+
+Each row in the original matrix becomes a column in the transposed matrix:
+
+* **Row 1 → Column 1**
+* **Row 2 → Column 2**
+* **Row 3 → Column 3**
+* and so on.
+
+For example:
+
+$$
+M =
+\begin{pmatrix}
+A \quad B \quad C \\
+D \quad E \quad F
+\end{pmatrix}
+$$
+
+becomes
+
+$$
+M^\top =
+\begin{pmatrix}
+A \quad D \\
+B \quad E \\
+C \quad F
+\end{pmatrix}
+$$
+
+Notice that the first row $\begin{pmatrix}A & B & C\end{pmatrix}$ becomes the first column, and the second row $\begin{pmatrix}D & E & F\end{pmatrix}$ becomes the second column.
+
+In other words, **the element at row $i$, column $j$ moves to row $j$, column $i$**.
+
+
 $$
 M =
 \begin{pmatrix}
