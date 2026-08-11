@@ -74,9 +74,9 @@ $$
 
 Shear Inverse Transform:
 
-$$ \mathbf{S^-1} =
+$$ \mathbf{S^{-1}} =
 \begin{bmatrix}
-1 \quad a \\
+1 \quad -a \\
 0 \quad 1
 \end{bmatrix}
 $$
