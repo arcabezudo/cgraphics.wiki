@@ -23,7 +23,7 @@ Rotation, Scale, and Shear
 
 You can scale in the x or y directions
 
-Formula for scale:
+Formula/Transform Matrix for scale:
 
 $$ Scale\mathbf{(S_x,S_y)} =
 \begin{bmatrix}
@@ -32,14 +32,33 @@ S_x \quad 0 \\
 \end{bmatrix}
 $$
 
-Formula for scale inverse:
+Formula/Transform Matrix for scale inverse:
 
-$$\mathbf{S^\neg{1}} =
+$$\mathbf{S^{-1}} =
 \begin{bmatrix}
-S_x \quad 0 \\
-0 \quad S_y
+S^{-1}_x \qquad 0 \\
+0 \qquad S^{-1}_y
 \end{bmatrix}
 $$
+
+$$ Scale\mathbf{(S_x,S_y)} =
+\begin{bmatrix}
+S_x \quad 0 \quad 0 \\
+0 \quad S_y \quad 0 \\
+0 \quad 0 \quad S_z
+\end{bmatrix}
+\begin{bmatrix}
+X \\
+Y \\
+Z
+\end{bmatrix} =
+\begin{bmatrix}
+S_x X \\
+S_y Y \\
+S_z Z
+\end{bmatrix}
+$$
+
 
 Composing Transforms
 3D rotations
