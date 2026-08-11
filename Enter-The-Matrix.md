@@ -147,6 +147,21 @@ $$\mathbf{(AB)}^\top = \mathbf{B}^\top \mathbf{A}^\top $$
 
 #### Vector Multiplication in Matrix Form
 
+* Dot Product
+
+$$\mathbf{A \cdot B = A^\top B}$$
+
+$$
+\begin{pmatrix}
+A_x \quad A_y \quad A_z 
+\end{pmatrix}
+\begin{pmatrix}
+A_x \\
+A_y \\
+A_z 
+\end{pmatrix} =
+\mathbf{A_xB_x + A_yB_y + A_zB_z}
+$$
 
 
 
