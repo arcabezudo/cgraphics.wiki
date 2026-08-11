@@ -157,7 +157,7 @@ $$
 
 * Properties:
    *  $\mathbf{MM^{-1} = M^{-1} A = I}$
-   *  $\mathbf{(M_1M_2)^{-1} = M_2^{-1} M_1^{-1}}$
+   *  $\mathbf{(M_1 M_2)^{-1}} = \mathbf{M_2^{-1}} \mathbf{M_1^{-1}}$
 
 #### Vector Multiplication in Matrix Form
 
