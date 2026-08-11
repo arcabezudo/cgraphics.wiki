@@ -3,5 +3,5 @@
 03 - [Vectors](Vectors)\
 04 - [Vectors Cross Product](Vectors-Cross-Product)\
 05 - [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basis-Frames)\
-06 - [Enter The Matrix](Enter-The-Matrix)
+06 - [Enter The Matrix](Enter-The-Matrix)\
 07 - [2D Transforms](2D-Transforms)
