@@ -163,7 +163,7 @@ B_z
 \mathbf{(A_x B_x + A_y B_y + A_z B_z)}
 $$
 
-* Cross Product
+* Cross Product (_seen before on cross product page!_)
 
 $$\mathbf{A} \times \mathbf{B} = 
 [\vec A]_\times \mathbf{B} =
@@ -176,12 +176,7 @@ A_z & 0 & -A_x \\
 B_x \\
 B_y \\
 B_z
-\end{pmatrix} =
-\begin{pmatrix} 
-A_yB_z - A_zB_y \\
-A_zB_x - A_xB_z \\
-A_xB_y - A_yB_x
-\end{pmatrix}$$
+\end{pmatrix}
 $$
 
 
