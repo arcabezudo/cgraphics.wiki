@@ -101,8 +101,8 @@ x' \\
 y'
 \end{bmatrix} =
 \begin{bmatrix}
-\cos{\theta} -\sin{\theta} \\
-\sin{\theta} \cos{\theta} 
+\cos{\theta} \quad {-}\sin{\theta} \\
+\sin{\theta} \quad \cos{\theta} 
 \end{bmatrix}
 \begin{bmatrix}
 x \\
