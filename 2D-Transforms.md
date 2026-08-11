@@ -65,6 +65,8 @@ $$
 
 process that you take a rectangular shape and transform it into a paralleogram
 
+X = X + AY
+
 $$ Shear =
 \begin{bmatrix}
 1 \quad a \\
