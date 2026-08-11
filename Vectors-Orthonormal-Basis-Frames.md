@@ -42,5 +42,5 @@ $$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
 2. Find $\mathbf{U}$
 
-$$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B}| \times \mathbf{W}}$$
+$$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B} \times \mathbf{W}|}$$
 
