@@ -77,8 +77,8 @@ $$
 * Non-commutative: $\mathbf{M_1M_2} \neq \mathbf{M_2M_1}$
 
 * Associative and distributive: 
-   * $\mathbf{M_1}(\mathbf{M_2 + M_3}) = \mathbf{M_1M_2} + \mathbf{M_1M_3}$
-   * $(\mathbf{M_1 + M_2})\mathbf{M_3} = \mathbf{M_1M_3} + \mathbf{M_2M_3}$
+   * $\mathbf{M_1}(\mathbf{M_2 + M_3}) = \mathbf{M_1M_2 + M_1M_3}$
+   * $\mathbf{(M_1 + M_2)}\mathbf{M_3} = \mathbf{M_1M_3 + M_2M_3}$
 
 #### Matrix-Vector Multiplication
 
