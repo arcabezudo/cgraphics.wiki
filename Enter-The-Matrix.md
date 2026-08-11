@@ -156,12 +156,31 @@ $$
 A_x \quad A_y \quad A_z 
 \end{pmatrix}
 \begin{pmatrix}
-A_x \\
-A_y \\
-A_z 
+B_x \\
+B_y \\
+B_z 
 \end{pmatrix} =
 \mathbf{(A_x B_x + A_y B_y + A_z B_z)}
 $$
+
+* Cross Product
+
+$$\mathbf{A \times B =
+\begin{pmatrix}
+0 \quad -A_z \quad A_y \\
+A_z \quad 0 \quad -A_x \\
+-A_y \quad A_x \quad 0 
+\end{pmatrix}
+\begin{pmatrix}
+B_x \\
+B_y \\
+B_z 
+\end{pmatrix}
+$$
+
+
+
+
 
 
 
