@@ -111,6 +111,21 @@ $$
 
 #### Transpose Matrix
 
+$$
+M =
+\begin{pmatrix}
+A & B & C\\
+D & E & F
+\end{pmatrix}
+\qquad\Longrightarrow\qquad
+M^\top =
+\begin{pmatrix}
+A & D\\
+B & E\\
+C & F
+\end{pmatrix}
+$$
+
 #### Identity Matrix and Inverses
 
 
