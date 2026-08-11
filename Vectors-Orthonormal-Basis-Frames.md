@@ -37,9 +37,9 @@ For example a camera has a viewing direction, but a viewing direction alone does
 Given:
 * $\mathbf{A}$ -- the primary direction (e.g. viewing direction)
 * $\mathbf{B}$ -- the reference direction (e.g world up)
-* $\mathbf{A} and \mathbf{B}$ are neither orthogonal nor unit norm.
+* $\mathbf{A}$ and $\mathbf{B}$ are neither orthogonal nor unit norm.
 
-We can accomplish this by constructing three mutually perpendicular unit vectors: $\mathbf{W}, \mathbf{U}, and \mathbf{V}$
+We can accomplish this by constructing three mutually perpendicular unit vectors: $\mathbf{W}, \mathbf{U},$ and $\mathbf{V}$
 
 * $\mathbf{W}$ and $\mathbf{U}$ are not orthogonal or unit norm.
 * We need to find a third Vector, $\mathbf{U}$
