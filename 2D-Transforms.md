@@ -61,6 +61,25 @@ S^{-1}_x \qquad 0 \\
 \end{bmatrix}
 $$
 
+#### Shear
+
+process that you take a rectangular shape and transform it into a paralleogram
+
+$$ Shear =
+\begin{bmatrix}
+1 \quad a \\
+0 \quad 1
+\end{bmatrix}
+$$
+
+Shear Inverse Transform:
+
+$$ \mathbf{S^-1} =
+\begin{bmatrix}
+1 \quad a \\
+0 \quad 1
+\end{bmatrix}
+$$
 
 Composing Transforms
 3D rotations
