@@ -13,6 +13,14 @@ $$\hat{\mathbf{x}} \cdot \hat{\mathbf{y}} = \hat{\mathbf{y}} \cdot \hat{\mathbf{
 
 $$\hat{|\mathbf{x}|} = \hat{|\mathbf{y}|} = \hat{|\mathbf{z}|} = 1$$
 
+can be written as the sum of it's projections on x, y, z. 
+
+Let's remember that vector projection is:
+
+$$\mathrm{proj}_\mathbf{B}(\mathbf{A}) = \frac{\mathbf{A} \cdot \mathbf {B}}{\|\mathbf {B}\|^2}\mathbf {B}$$
+
+Since $\hat{|\mathbf{x}|}, \hat{|\mathbf{y}|}, \hat{|\mathbf{z}|}$ are unit vectors. The denominator is 1 and therefore can be removed.
+
 $$\mathbf{p} = \left (\mathbf{p} \cdot \mathbf{u} \right)\mathbf{u} + \left(\mathbf{p} \cdot \mathbf{v}\right)\mathbf{v} + \left(\mathbf{p} \cdot \mathbf{w}\right)\mathbf{w}$$
 
 Orthonormal coordinate frames can be used to represent many things. For example:
