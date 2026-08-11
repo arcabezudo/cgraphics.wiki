@@ -38,7 +38,7 @@ We can accomplish this by associating a vector, $\mathbf{W}$ with $\mathbf{A}, a
 
 1. Find $\mathbf{W}$
 
-$$\mathbf{W} = \frac{mathbf{A}}{|\mathbf{A}|}$$
+$$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
 2. Find $\mathbf{U}    
 
