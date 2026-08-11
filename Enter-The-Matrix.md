@@ -21,7 +21,7 @@ $$\begin{pmatrix}
 0 \qquad 4
 \end{pmatrix}
 \begin{pmatrix} 
-\color{red)3 \qquad \color{blue}6 \qquad \color{green}9 \qquad \color{yellow}4 \\
+\color{red}3 \qquad \color{blue}6 \qquad \color{green}9 \qquad \color{yellow}4 \\
 \color{red}2 \qquad \color{blue}7 \qquad \color{green}8 \qquad \color{yellow}3
 \end{pmatrix} =
 \begin{pmatrix} 
