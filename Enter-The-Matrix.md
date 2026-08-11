@@ -49,6 +49,12 @@ $$\begin{pmatrix}
 $$
 
 
+* Matrix-Vector Multiplication
+
+
+* Transpose Matrix
+
+* Identity Matrix and Inverses
 
 
 
