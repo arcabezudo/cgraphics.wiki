@@ -83,11 +83,6 @@ $$ \mathbf{S^{-1}} =
 \end{bmatrix}
 $$
 
-Composing Transforms
-3D rotations
-Translations: Homogeneous Coordinates (next section)
-Transforming Normals (next section)
-
 #### Rotations
 * Linear
 * Communitive (only in 2D)
