@@ -95,10 +95,12 @@ $$\begin{pmatrix}
 0 \quad 1 \\
 \end{pmatrix}
 \begin{pmatrix} 
-X \quad Y \\
+X \\
+Y
 \end{pmatrix} =
 \begin{pmatrix} 
--X \quad Y \\
+-X \\
+Y
 \end{pmatrix}
 $$
 
