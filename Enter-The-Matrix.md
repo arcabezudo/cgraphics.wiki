@@ -1,4 +1,4 @@
-## Matrices 
+## ## Matrices 
 
 Can be used to transform points (vectors)
 
@@ -103,7 +103,11 @@ Y
 Y
 \end{pmatrix}
 $$
-![alt](https://www.math-only-math.com/images/reflection-in-y-axis.png)
+
+<div align="center">
+  <img src="https://www.math-only-math.com/images/reflection-in-y-axis.png" alt="Description">
+</div>
+
 
 #### Transpose Matrix
 
