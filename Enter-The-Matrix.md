@@ -163,7 +163,7 @@ $$
 
 * Dot Product
 
-$$\mathbf{A \cdot B = A^\top B = B^\top A}$$
+$$\mathbf{A \cdot B = A^\top B}$$
 
 $$
 \begin{pmatrix}
