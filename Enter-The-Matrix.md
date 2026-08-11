@@ -122,32 +122,6 @@ Each row in the original matrix becomes a column in the transposed matrix:
 * **Row 3 → Column 3**
 * and so on.
 
-For example:
-
-$$
-M =
-\begin{pmatrix}
-A \quad B \quad C \\
-D \quad E \quad F
-\end{pmatrix}
-$$
-
-becomes
-
-$$
-M^\top =
-\begin{pmatrix}
-A \quad D \\
-B \quad E \\
-C \quad F
-\end{pmatrix}
-$$
-
-Notice that the first row $\begin{pmatrix}A & B & C\end{pmatrix}$ becomes the first column, and the second row $\begin{pmatrix}D & E & F\end{pmatrix}$ becomes the second column.
-
-In other words, **the element at row $i$, column $j$ moves to row $j$, column $i$**.
-
-
 $$
 M =
 \begin{pmatrix}
@@ -163,7 +137,15 @@ C & F
 \end{pmatrix}
 $$
 
+* Applies to Matrix Inverse
+   * To transpose the product of two matrices. You reverse the order and transpose the individual matrices.
+
+$$\mathbf{(AB)}^\top = \mathbf{B}^\top \mathbf{A}^\top $$
+
 #### Identity Matrix and Inverses
+
+
+#### Vector Multiplication in Matrix Form
 
 
 
