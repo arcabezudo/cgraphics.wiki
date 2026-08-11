@@ -88,4 +88,25 @@ Composing Transforms
 Translations: Homogeneous Coordinates (next section)
 Transforming Normals (next section)
 
+#### Rotations
+* Linear
+* Communitive (only in 2D)
+
+$$\text R(X+Y) = R(X) + R(Y)$$
+
+Rotation Transform Matrix:
+
+$$\begin{bmatrix}
+x' \\
+y'
+\end{bmatrix} =
+\begin{bmatrix}
+\cos{\theta} -\sin{\theta} \\
+\sin{\theta} \cos{\theta} 
+\end{bmatrix}
+\begin{bmatrix}
+x \\
+y
+\end{bmatrix}
+$$
 
