@@ -10,10 +10,14 @@ M_2N_1 \qquad M_2N_2 \\
 M_3N_1 \qquad M_3N_2
 \end{pmatrix}$$
 
-Operations on a Matrix:
-* Addition and Multiplication by a scalar
+### Operations on a Matrix
+***
 
-* Matrix-Matrix Multiplication
+#### Addition and Multiplication by a scalar
+<br>
+<br>
+
+#### Matrix-Matrix Multiplication
 
 $$\begin{pmatrix} 
 A \qquad B \\
@@ -69,12 +73,19 @@ M \qquad N
 \end{pmatrix}
 \qquad \text{NOT LEGAL!!}
 $$
-* Matrix-Vector Multiplication
+
+* Non-commutative: $\mathbf{M_1M_2} \neq \mathbf{M_2M_1}$
+
+* Associative and distributive: 
+   * $\mathbf{M_1}(\mathbf{M_2 + M_3}) = \mathbf{M_1M_2} + \mathbf{M_1M_3}$
+   * $(\mathbf{M_1 + M_2})\mathbf{M_3} = \mathbf{M_1M_3} + \mathbf{M_2M_3}$
+
+#### Matrix-Vector Multiplication
 
 
-* Transpose Matrix
+#### Transpose Matrix
 
-* Identity Matrix and Inverses
+#### Identity Matrix and Inverses
 
 
 
