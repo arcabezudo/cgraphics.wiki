@@ -16,7 +16,7 @@ Operations on a Matrix:
 * Matrix-Matrix Multiplication
 
 $$\begin{pmatrix} 
-1 \qquad 2 \\
+1 \qquad 3 \\
 5 \qquad 2 \\
 0 \qquad 4
 \end{pmatrix}
