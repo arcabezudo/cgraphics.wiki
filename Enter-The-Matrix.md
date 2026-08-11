@@ -165,7 +165,7 @@ $$
 
 * Cross Product
 
-$$\mathbf{A \times B =
+$$\mathbf{A \times B} =
 \begin{pmatrix}
 0 \quad -A_z \quad A_y \\
 A_z \quad 0 \quad -A_x \\
