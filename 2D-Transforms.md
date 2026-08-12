@@ -135,8 +135,9 @@ $$ \mathbf x_3 \neq SRX_1 $$
 * Option 1: Find the matrix composition, then invert it.
 * Option 2: Invert each transform, then swap the order you would have applied if doing a normal transform.
 
+$$\mathbf {M = M_1M_2M_3}$$
 
+$$M^{-1} = M^{-1}_3M^{-1}_2M^{-1}_1$$
 
-3D rotations
-Translations: Homogeneous Coordinates (next section)
-Transforming Normals (next section)
+$$M^{-1}M = M^{-1}_3(M^{-1}_2(M^{-1}_1M_1)M_2)M_3$$
+
