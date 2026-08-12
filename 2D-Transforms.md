@@ -105,3 +105,20 @@ y
 \end{bmatrix}
 $$
 
+### Composing Transforms
+
+* Combining to transforms
+* E.g first scale by 2, then rotate by 45 degrees
+* Not Commutative
+
+#### Composing rotations + scales
+
+$$ x_2 = Sx_1 $$
+$$ x_3 = Rx_2 $$
+$$ x_3 = R(Sx_1) = (RS)x_1 $$ 
+$$ x_3 = SRX_3 $$
+
+
+3D rotations
+Translations: Homogeneous Coordinates (next section)
+Transforming Normals (next section)
