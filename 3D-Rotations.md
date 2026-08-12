@@ -1,4 +1,4 @@
-Rotations on Coordinate Axis
+#### Rotations on Coordinate Axis
 
 $$
 R_z = \begin{bmatrix}
