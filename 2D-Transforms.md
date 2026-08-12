@@ -87,7 +87,7 @@ $$
 * Linear
 * Commutative (only in 2D)
 
-Note: $R$ means to perform a rotation.
+Note: $R(N)$ means to perform a rotation by angle N. 
 
 $$\text R(X+Y) = R(X)R(Y) = R(Y)R(X)$$
 
