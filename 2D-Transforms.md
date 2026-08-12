@@ -87,7 +87,9 @@ $$
 * Linear
 * Communitive (only in 2D)
 
-$$\text R(X+Y) = R(X) + R(Y)$$
+Note: $R$ means to perform a rotation.
+
+$$\text R(X+Y) = R(X)R(Y) = R(Y)R(X)$$$
 
 Rotation Transform Matrix:
 
