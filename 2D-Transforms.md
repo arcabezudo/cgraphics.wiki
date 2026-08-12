@@ -85,11 +85,11 @@ $$
 
 #### Rotations
 * Linear
-* Communitive (only in 2D)
+* Commutative (only in 2D)
 
 Note: $R$ means to perform a rotation.
 
-$$\text R(X+Y) = R(X)R(Y) = R(Y)R(X)$$$
+$$\text R(X+Y) = R(X)R(Y) = R(Y)R(X)$$
 
 Rotation Transform Matrix:
 
