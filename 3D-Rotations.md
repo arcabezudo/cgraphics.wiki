@@ -13,4 +13,4 @@ x \\
 y
 \end{bmatrix}$$
 
-$$ R^R = I $$ 
+$$ {R^T}R = I $$ 
