@@ -115,7 +115,11 @@ $$
 
 $$ x_2 = Sx_1 $$
 $$ x_3 = Rx_2 $$
+
+* Associative
 $$ x_3 = R(Sx_1) = (RS)x_1 $$ 
+
+* Not Commutative
 $$ \mathbf x_3 \neq SRX_1 $$
 
 
