@@ -87,9 +87,7 @@ $$
 * Linear
 * Commutative (only in 2D)
 
-Note: $R(N)$ means to perform a rotation by angle N. 
-
-$$\text R(X+Y) = R(X)R(Y) = R(Y)R(X)$$
+$$R(θ)(A+B)=R(θ)A+R(θ)B$$
 
 Rotation Transform Matrix:
 
