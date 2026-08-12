@@ -4,25 +4,28 @@
 * Rows/Columns orthonormal
 
 $$
-R_z = \begin{bmatrix}
-\cos{\theta} \quad -\sin{\theta} \quad 0 \\
-\sin{\theta} \quad \cos{\theta} \quad 0 \\
-0 \quad 0 \quad 1
-\end{bmatrix}$$
+R_z =
+\begin{pmatrix}
+\cos\theta & -\sin\theta & 0 \\
+\sin\theta & \cos\theta  & 0 \\
+0          & 0           & 1
+\end{pmatrix}
+$$
+
 
 $$
-R_y = \begin{bmatrix}
-\cos{\theta}  \quad 0 \quad \sin{\theta} \\
-0 \quad 1 \quad 0 \\
--\sin{\theta} \quad 0 \quad \cos{\theta}
-\end{bmatrix}$$
+R_y = \begin{pmatrix}
+\cos\theta  & 0 & \sin\theta \\
+0           & 1 & 0 \\
+-\sin\theta & 0 & \cos\theta
+\end{pmatrix}$$
 
 $$
-R_x = \begin{bmatrix}
-1 \quad 0 \quad 0 \\
-0 \quad \cos{\theta} \quad -\sin{\theta} \\
-0 \quad \sin{\theta} \quad \cos{\theta}
-\end{bmatrix}$$
+R_x = \begin{pmatrix}
+1 & 0          & 0 \\
+0 & \cos\theta & -\sin\theta \\
+0 & \sin\theta & \cos\theta
+\end{pmatrix}$$
 
 
 
