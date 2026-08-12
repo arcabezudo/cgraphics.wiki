@@ -28,4 +28,31 @@ R_x = \begin{pmatrix}
 \end{pmatrix}$$
 
 
+#### Geometric Interpretation of 3D Rotations
+
+
+* 3 orthonormal vectors can construct rotation matrix
+* Each row of the the rotation matrix is 1 of the 3 unit vectors of new coordinate frame
+
+$$
+R_{uvw} = \begin{pmatrix}
+U_x & U_y & U_z \\
+V_x & V_y & V_z \\
+W_x & W_y & W_z
+\end{pmatrix}$$
+
+
+$$
+Rp = \begin{pmatrix}
+U_x & U_y & U_z \\
+V_x & V_y & V_z \\
+W_x & W_y & W_z
+\end{pmatrix}
+\begin{pmatrix}
+P_x \\
+P_y \\
+P_z
+\end{pmatrix}$$
+$$
+
 
