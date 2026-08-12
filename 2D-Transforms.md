@@ -27,8 +27,8 @@ Formula/Transform Matrix for scale:
 
 $$ Scale\mathbf{(S_x,S_y)} =
 \begin{bmatrix}
-S_x \quad 0 \\
-0 \quad S_y
+S_x & 0 \\
+0   & S_y
 \end{bmatrix}
 $$
 
