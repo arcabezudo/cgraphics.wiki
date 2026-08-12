@@ -56,8 +56,8 @@ Formula/Transform Matrix for scale inverse:
 
 $$\mathbf{S^{-1}} =
 \begin{bmatrix}
-S^{-1}_x \qquad 0 \\
-0 \qquad S^{-1}_y
+S^{-1}_x & 0 \\
+0        & S^{-1}_y
 \end{bmatrix}
 $$
 
