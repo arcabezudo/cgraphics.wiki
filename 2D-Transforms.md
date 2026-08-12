@@ -105,11 +105,17 @@ y
 \end{bmatrix}
 $$
 
+* Constructing Rotation Matrix from Angles
+
+$$ R(\theta_1 + \theta_2) = R(\theta_1)R(\theta_2) $$
+
+
 ### Composing Transforms
 
 * Combining to transforms
 * E.g first scale by 2, then rotate by 45 degrees
 * Not Commutative
+* order of operation is right to left. right most transform acts on data first.
 
 #### Composing rotations + scales
 
