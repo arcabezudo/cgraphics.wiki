@@ -124,6 +124,12 @@ $$ x_3 = R(Sx_1) = (RS)x_1 $$
 
 $$ \mathbf x_3 \neq SRX_1 $$
 
+#### Inverting Composing Transforms
+
+* Option 1: Find the matrix composition, then invert it.
+* Option 2: Invert each transform, then swap the order you would have applied if doing a normal transform.
+
+
 
 3D rotations
 Translations: Homogeneous Coordinates (next section)
