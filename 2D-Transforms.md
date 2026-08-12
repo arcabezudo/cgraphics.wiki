@@ -116,7 +116,7 @@ $$
 $$ x_2 = Sx_1 $$
 $$ x_3 = Rx_2 $$
 $$ x_3 = R(Sx_1) = (RS)x_1 $$ 
-$$ x_3 = SRX_3 $$
+$$ x_3 \neq SRX_3 $$
 
 
 3D rotations
