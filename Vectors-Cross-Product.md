@@ -87,9 +87,9 @@ _notation:_
 $$
 [\vec A]_\times =
 \begin{pmatrix}
-0 & -A_z & A_y \\
-A_z & 0 & -A_x \\
--A_y & A_x & 0
+0    & -A_z & A_y \\
+A_z  & 0    & -A_x \\
+-A_y & A_x  & 0
 \end{pmatrix}
 $$
 
@@ -99,9 +99,9 @@ Now we can state that the cross product of $\mathbf{A} \times \mathbf{B} = [\vec
 $$
 [\vec A]_\times \mathbf{B} =
 \begin{pmatrix}
-0 & -A_z & A_y \\
-A_z & 0 & -A_x \\
--A_y & A_x & 0
+0    & -A_z & A_y \\
+A_z  & 0    & -A_x \\
+-A_y & A_x  & 0
 \end{pmatrix}
 \begin{pmatrix}
 B_x \\
