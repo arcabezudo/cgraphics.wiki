@@ -36,9 +36,9 @@ Each coordinate is multiplied by the corresponding scale factor.
 
 $$ Scale\mathbf{(S_x,S_y,S_z)} =
 \begin{bmatrix}
-S_x \quad 0 \quad 0 \\
-0 \quad S_y \quad 0 \\
-0 \quad 0 \quad S_z
+S_x & 0   & 0 \\
+0   & S_y & 0 \\
+0   & 0   & S_z
 \end{bmatrix}
 \begin{bmatrix}
 X \\
@@ -69,8 +69,8 @@ X = X + AY
 
 $$ Shear =
 \begin{bmatrix}
-1 \quad a \\
-0 \quad 1
+1 & a \\
+0 & 1
 \end{bmatrix}
 $$
 
@@ -78,8 +78,8 @@ Shear Inverse Transform:
 
 $$ \mathbf{S^{-1}} =
 \begin{bmatrix}
-1 \quad -a \\
-0 \quad 1
+1 & -a \\
+0 & 1
 \end{bmatrix}
 $$
 
@@ -96,8 +96,8 @@ x' \\
 y'
 \end{bmatrix} =
 \begin{bmatrix}
-\cos(\theta) \quad -\sin(\theta) \\
-\sin(\theta) \quad \cos(\theta) 
+\cos\theta & -\sin\theta \\
+\sin\theta & \cos\theta 
 \end{bmatrix}
 \begin{bmatrix}
 x \\
@@ -111,12 +111,12 @@ $$ {R^T}R = I $$
 <br>
 
 $$\begin{bmatrix}
-\cos{\theta} \quad \sin{\theta} \\
--\sin{\theta} \quad \cos{\theta}
+\cos\theta  & \sin\theta \\
+-\sin\theta & \cos\theta
 \end{bmatrix}
 \begin{bmatrix}
-cos{\theta} \quad -sin{\theta} \\
-sin{\theta} \quad cos{\theta}
+cos\theta & -sin\theta \\
+sin\theta & cos\theta
 \end{bmatrix} =
 \begin{bmatrix}
 1 \quad 0 \\
