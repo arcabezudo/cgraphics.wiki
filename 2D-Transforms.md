@@ -105,6 +105,25 @@ y
 \end{bmatrix}
 $$
 
+* rotations are orthogonal
+
+$$ {R^T}R = I $$ 
+<br>
+
+$$\begin{bmatrix}
+\cos{\theta} \quad \sin{\theta} \\
+-\sin{\theta} \quad \cos{\theta}
+\end{bmatrix}
+\begin{bmatrix}
+cos{\theta} \quad -sin{\theta} \\
+sin{\theta} \quad cos{\theta}
+\end{bmatrix} =
+\begin{bmatrix}
+1 \quad 0 \\
+0 \quad 1
+\end{bmatrix}
+$$
+
 * Constructing Rotation Matrix from Angles
 
 $$ R(\theta_1 + \theta_2) = R(\theta_1)R(\theta_2) $$
