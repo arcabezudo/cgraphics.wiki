@@ -5,9 +5,9 @@ Can be used to transform points (vectors)
 Array of numbers ( m $\times$ n, m = rows, n = columns )
 
 $$\begin{pmatrix} 
-M_1N_1 \qquad M_1N_2 \\
-M_2N_1 \qquad M_2N_2 \\
-M_3N_1 \qquad M_3N_2
+M_1N_1 & M_1N_2 \\
+M_2N_1 & M_2N_2 \\
+M_3N_1 & M_3N_2
 \end{pmatrix}$$
 
 ### Operations on a Matrix
@@ -20,18 +20,18 @@ M_3N_1 \qquad M_3N_2
 #### Matrix-Matrix Multiplication
 
 $$\begin{pmatrix} 
-A \qquad B \\
-C \qquad D \\
-E \qquad F
+A & B \\
+C & D \\
+E & F
 \end{pmatrix} 
 \begin{pmatrix} 
-3 \qquad 6 \qquad 9 \qquad 4 \\
-2 \qquad 7 \qquad 8 \qquad 3
+3 & 6 & 9 & 4 \\
+2 & 7 & 8 & 3
 \end{pmatrix} =
 \begin{pmatrix} 
-3A+2B \qquad 6A+7B \qquad 9A+8B \qquad 4A+3B  \\
-3C+2D \qquad 6C+7D \qquad 9C+8D \qquad 4C+3D \\
-3E+2F \qquad 6E+7F \qquad 9E+8F \qquad 4E+3F
+3A+2B & 6A+7B & 9A+8B & 4A+3B  \\
+3C+2D & 6C+7D & 9C+8D & 4C+3D \\
+3E+2F & 6E+7F & 9E+8F & 4E+3F
 \end{pmatrix}
 $$
 
@@ -43,18 +43,18 @@ $$\Large  \text{number of columns in } M_1  == \text{number of rows in } M_2$$
 <br>
 
 $$\begin{pmatrix} 
-1 \qquad 3 \\
-5 \qquad 2 \\
-0 \qquad 4
+1 & 3 \\
+5 & 2 \\
+0 & 4
 \end{pmatrix}
 \begin{pmatrix} 
-\color{red}3 \qquad \color{blue}6 \qquad \color{green}9 \qquad \color{purple}4 \\
-\color{red}2 \qquad \color{blue}7 \qquad \color{green}8 \qquad \color{purple}3
+\color{red}3 & \color{blue}6 & \color{green}9 & \color{purple}4 \\
+\color{red}2 & \color{blue}7 & \color{green}8 & \color{purple}3
 \end{pmatrix} =
 \begin{pmatrix} 
-\color{red}9 \qquad \color{blue}27 \qquad \color{green}33 \qquad \color{purple}13  \\
-\color{red}19 \qquad \color{blue}44 \qquad \color{green}61 \qquad \color{purple}26 \\
-\color{red}8 \qquad \color{blue}28 \qquad \color{green}32 \qquad \color{purple}12
+\color{red}9  & \color{blue}27 & \color{green}33 & \color{purple}13  \\
+\color{red}19 & \color{blue}44 & \color{green}61 & \color{purple}26 \\
+\color{red}8  & \color{blue}28 & \color{green}32 & \color{purple}12
 \end{pmatrix}
 $$
 
@@ -63,13 +63,13 @@ $$
 $$
 \text{THUS} \qquad
 \begin{pmatrix} 
-A \qquad B \qquad C \qquad D \\
-E \qquad F \qquad G \qquad H
+A & B & C & D \\
+E & F & G & H
 \end{pmatrix} 
 \begin{pmatrix} 
-I \qquad J \\
-K \qquad L \\
-M \qquad N
+I & J \\
+K & L \\
+M & N
 \end{pmatrix}
 \qquad \text{NOT LEGAL!!}
 $$
@@ -91,8 +91,8 @@ $$\text{m number of rows x 1 column}  (mx1)$$
 * Example 1: 2D reflection about y-axis.
 
 $$\begin{pmatrix} 
--1 \quad 0 \\
-0 \quad 1 \\
+-1 & 0 \\
+0  & 1 \\
 \end{pmatrix}
 \begin{pmatrix} 
 X \\
@@ -167,7 +167,7 @@ $$\mathbf{A \cdot B = A^\top B}$$
 
 $$
 \begin{pmatrix}
-A_x \quad A_y \quad A_z 
+A_x & A_y & A_z 
 \end{pmatrix}
 \begin{pmatrix}
 B_x \\
