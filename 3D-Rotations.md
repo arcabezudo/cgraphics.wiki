@@ -14,6 +14,8 @@ y
 \end{bmatrix}$$
 
 $$ {R^T}R = I $$ 
+<br>
+
 $$\begin{bmatrix}
 \cos{\theta} \quad \sin{\theta} \\
 -\sin{\theta} \quad \cos{\theta}
