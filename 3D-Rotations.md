@@ -5,8 +5,8 @@ x' \\
 y'
 \end{bmatrix} =
 \begin{bmatrix}
-\cos{\theta} -sin{\theta} \\
-\sin{\theta} cos{\theta}
+\cos{\theta} -\sin{\theta} \\
+\sin{\theta} \cos{\theta}
 \end{bmatrix}
 \begin{bmatrix}
 x \\
@@ -15,8 +15,8 @@ y
 
 $$ {R^T}R = I $$ 
 $$\begin{bmatrix}
-\cos{\theta} sin{\theta} \\
-\-sin{\theta} cos{\theta}
+\cos{\theta} \sin{\theta} \\
+-\sin{\theta} \cos{\theta}
 \end{bmatrix}
 \begin{bmatrix}
 \cos{\theta} -sin{\theta} \\
