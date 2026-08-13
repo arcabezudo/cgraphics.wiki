@@ -68,18 +68,32 @@ Two major multiplication methods for vectors
 
 The dot product measures how much one vector points in the direction of another.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Relationship | Angle | Dot product
--- | -- | --
-Same direction → | (0^\circ) | (+
-Perpendicular ↑ → | (90^\circ) | (0)
-Opposite direction ← → | (180^\circ) | (-
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+<table>
+  <thead>
+    <tr>
+      <th>Relationship</th>
+      <th>Angle</th>
+      <th>Dot Product</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Same direction →</td>
+      <td>0°</td>
+      <td>+|A||B|</td>
+    </tr>
+    <tr>
+      <td>Perpendicular ↑ →</td>
+      <td>90°</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Opposite direction ← →</td>
+      <td>180°</td>
+      <td>−|A||B|</td>
+    </tr>
+  </tbody>
+</table>
 
 The dot product is commutative:
 
