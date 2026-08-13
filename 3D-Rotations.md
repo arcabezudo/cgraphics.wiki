@@ -52,7 +52,13 @@ W_x & W_y & W_z
 P_x \\
 P_y \\
 P_z
-\end{pmatrix}$$
+\end{pmatrix} =
+\begin{pmatrix}
+U \cdot p \\
+V \cdot p \\
+W \cdot p
+\end{pmatrix}
 $$
+
 
 
