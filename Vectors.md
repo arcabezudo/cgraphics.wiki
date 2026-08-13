@@ -65,6 +65,22 @@ Two major multiplication methods for vectors
 * Orthonormal bases and coordinate frames
 
 ### Dot(scalar) product
+
+The dot product measures how much one vector points in the direction of another.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Relationship | Angle | Dot product
+-- | -- | --
+Same direction → | (0^\circ) | (+
+Perpendicular ↑ → | (90^\circ) | (0)
+Opposite direction ← → | (180^\circ) | (-
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 The dot product is commutative:
 
 $$
@@ -75,7 +91,7 @@ Thus if you know the components, you can simply multiply:
 
 $$\mathbf{A} \cdot \mathbf{B} = \mathbf{A_x} \mathbf{B_x} + \mathbf{A_y}\mathbf{B_y}$$
 
-If the vectors are not aligned. We must multiply the magnitude by the angle between two vectors:
+If you know the magnitude, but not the components. We must multiply the magnitude by the angle between two vectors:
 
 $$
 \mathbf{A} \cdot \mathbf{B} = |\mathbf{A}||\mathbf{B}|\cos(\theta)
