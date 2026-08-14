@@ -63,5 +63,11 @@ W \cdot p
 \end{pmatrix}
 $$
 
+#### Non Commutativity
+
+The order of applying rotations matter in 3D rotations.
+
+Rotation by X then Y is not the same as Y then X.
+
 
 
