@@ -69,5 +69,9 @@ The order of applying rotations matter in 3D rotations.
 
 Rotation by X then Y is not the same as Y then X.
 
+#### Arbitrary Rotation Formula (_axis angle rotations_)
+
+
+
 
 
