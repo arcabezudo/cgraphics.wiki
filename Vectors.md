@@ -66,7 +66,7 @@ Two major multiplication methods for vectors
 
 ### Dot(scalar) product
 
-The dot product measures how much one vector points in the direction of another.
+The dot product measures how much one vector points in the direction of another. The result of a dot product is a Scalar.
 
 <table>
   <thead>
