@@ -5,7 +5,7 @@ The idea of the cross product is the **area** of a parallelogram spanned by $\ma
 * cross product is orthogonal (at right angles **90°**  to each other) to two initial vectors
 * two vectors are orthogonal if their dot product is zero. This means they are perpendicular, even in higher-dimensional spaces.
 * useful in constructing coordinate systems (will get to later)
-* the result of cross product is two vectors. 
+* the result of cross product is a new vector that is orthogonal to both original vectors. 
 
 <table>
   <tr>
