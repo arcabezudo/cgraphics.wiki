@@ -74,4 +74,4 @@ Rotation by X then Y is not the same as Y then X.
 
 
 
-
+$$\large V_{rot} = (1- \cos(\theta)) (V \cdot n)n + \cos(\theta)V + \sin(\theta)(n v)$$
