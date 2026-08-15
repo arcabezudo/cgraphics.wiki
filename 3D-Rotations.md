@@ -83,11 +83,3 @@ $$
 +
 \underbrace{\sin\theta(\mathbf{k}\times\mathbf{v})}_{\text{perpendicular component}}
 $$
-
-$$
-\underbrace{\mathbf{v}\cos\theta}_{\text{original vector}}
-+
-\underbrace{(\mathbf{k}\times\mathbf{v})\sin\theta}_{\text{perpendicular component}}
-+
-\underbrace{\mathbf{k}(\mathbf{k}\cdot\mathbf{v})(1-\cos\theta)}_{\text{axis component}}
-$$
