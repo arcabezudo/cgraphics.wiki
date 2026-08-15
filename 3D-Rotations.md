@@ -78,7 +78,7 @@ There is several rotation formulas, we will discuss specifically rotation around
 Suppose:
 * v = vector you want to rotate
 * k = unit vector representing the axis of rotation 
-   *(if k  is not unit vector, it should be normalized before using it in formula)
+   * (if k  is not unit vector, it should be normalized before using it in formula)
 * θ = angle of rotation
 
 
