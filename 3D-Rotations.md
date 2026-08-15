@@ -75,3 +75,12 @@ Rotation by X then Y is not the same as Y then X.
 
 
 $$\large V_{rot} = (1- \cos(\theta)) (V \cdot N)N + \cos(\theta)V + \sin(\theta)\mathbf{(N \times V)}$$
+
+$$
+\underbrace{\mathbf{k}(\mathbf{k}\cdot\mathbf{v})(1-\cos\theta)}_{\text{axis component}}
++
+\underbrace{\mathbf{v}\cos\theta}_{\text{original vector}}
++
+\underbrace{(\mathbf{k}\times\mathbf{v})\sin\theta}_{\text{perpendicular component}}
+
+$$
