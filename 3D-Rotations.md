@@ -76,9 +76,9 @@ There is several rotation formulas, we will discuss specifically rotation around
 **Rodrigues' Rotation Formula**
 
 Suppose:
-v = vector you want to rotate
-k = unit vector representing the axis of rotation
-θ = angle of rotation
+* v = vector you want to rotate
+* k = unit vector representing the axis of rotation
+* θ = angle of rotation
 
 
 
