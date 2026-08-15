@@ -77,9 +77,9 @@ Rotation by X then Y is not the same as Y then X.
 $$\large V_{rot} = (1- \cos(\theta)) (V \cdot N)N + \cos(\theta)V + \sin(\theta)\mathbf{(N \times V)}$$
 
 $$
-\underbrace{(1-\cos\theta)(\mathbf{k}\cdot\mathbf{v})\mathbf{k}}_{\text{axis component}}
+\underbrace{(1-\cos(\theta))(\mathbf{k}\cdot\mathbf{v})\mathbf{k}}_{\text{axis component}}
 \quad + 
-\underbrace{\mathbf{v}\cos\theta}_{\text{original vector}}
+\underbrace{\mathbf{v}\cos(\theta)}_{\text{original vector}}
 +
-\underbrace{\sin\theta(\mathbf{k}\times\mathbf{v})}_{\text{perpendicular component}}
+\underbrace{\sin(\theta)(\mathbf{k}\times\mathbf{v})}_{\text{perpendicular component}}
 $$
