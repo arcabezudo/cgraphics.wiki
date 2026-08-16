@@ -61,3 +61,18 @@ z \\
 \color{red}1
 \end{pmatrix}
 $$
+
+#### General Translation Matrix:
+
+$$ T =
+\begin{pmatrix}
+1 & 0 & 0 & T_x \\
+0 & 1 & 0 & T_y \\
+0 & 0 & 1 & T_z \\
+0 & 0 & 0 & 1
+\end{pmatrix} =
+\begin{pmatrix}
+I_3 & T \\
+0   & 1
+\end{pmatrix}
+$$
