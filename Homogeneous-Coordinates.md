@@ -17,6 +17,19 @@ z \\
 1
 \end{bmatrix}$$
 
+#### Property:
+
+homogeneous coordinates are defined so that multiple 4D representations can correspond to the same 3D point.
+
+1) start with an inhomogeneous point: $\mathbf{P = (3, 2, 4)}$
+2) turn it homogeneous by adding additional 4th value, $w$: $\mathbf{P_h = (3, 2, 4, 1)}$
+   * Point $P_H$ can also be represented by: $\mathbf{P_h = (6, 4, 8, 2) == (3, 2, 4, 1)}$
+3) $x,y,z$ describe the spatial information, while $w$ tells us how that spatial information should be scaled when converting back to ordinary Cartesian coordinates.
+
+$$ \mathbf{x = \frac{x_h}w}, \quad \mathbf{y = \frac{y_h}w}, \quad \mathbf{z = \frac{z_h}w}$$
+
+$$\mathbf{(6, 4, 8, 2) \rightarrow (3, 2, 4)}$$
+
 ### Translation
 
 Move x, by n units, leave y and z coodinates unchanged
