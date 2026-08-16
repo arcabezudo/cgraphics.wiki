@@ -6,6 +6,17 @@
 
 ## Homogeneous Coordinates
 
+A way of representing points and vectors using **one extra coordinate**. This means that transformations like translations, rotation, and scaling can be represented using matrices.
+
+#### Example (3D point):
+
+$$p = \begin{bmatrix}
+x \\
+y \\
+z \\
+1
+\end{bmatrix}$$
+
 ### Translation
 
 Move x, by n units, leave y and z coodinates unchanged
