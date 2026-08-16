@@ -153,7 +153,7 @@ R_{31} & R_{32} & R_{33} & 0 \\
 0 & 0 & 0 & 1
 \end{pmatrix} =
 \begin{pmatrix}
-R_{3x3} & R_{3_3}T_{3x1} \\
+R_{3x3} & R_{3x3}T_{3x1} \\
 0_{1x3} & 1
 \end{pmatrix}
 $$
