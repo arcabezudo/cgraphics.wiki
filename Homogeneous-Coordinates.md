@@ -8,4 +8,32 @@
 
 ### Translation
 
-$\text Move a vector, X, by N units, leave Y and Z vectors unchanged$ 
+Move x, by n units, leave y and z coodinates unchanged
+
+Add a fourth coordinate to the vector, called a homogeneous coordinate
+
+$$\begin{pmatrix}
+x \\
+y \\
+z \\
+w
+\end{pmatrix} =
+\begin{pmatrix}
+1 & 0 & 0 & 5 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+x \\
+y \\
+z \\
+1
+\end{pmatrix} =
+\begin{pmatrix}
+x + 5\\
+y \\
+z \\
+1
+\end{pmatrix}
+$$
