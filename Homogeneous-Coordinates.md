@@ -6,7 +6,7 @@
 
 ## Homogeneous Coordinates
 
-A way of representing points and vectors using **one extra coordinate**. This means that transformations like translations, rotation, and scaling can be represented using matrices.
+A way of representing points and vectors using **one extra coordinate**. This means that transformations like translations, rotation, scaling, and prospective projection can be represented using matrices.
 
 #### Example (3D point):
 
