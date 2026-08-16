@@ -107,3 +107,28 @@ Order Matters, $TR  \neq RT$
 Used as the general form for rigid body transformations
 
 $$ P' = (TR)P = MP = RP + T $$
+
+$$ M =
+\begin{pmatrix}
+1 & 0 & 0 & T_x \\
+0 & 1 & 0 & T_y \\
+0 & 0 & 1 & T_z \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+R_11 & R_12 & R_13 & 0 \\
+R_21 & R_22 & R_23 & 0 \\
+R_31 & R_32 & R_33 & 0 \\
+0    & 0    & 0    & 1 
+\end{pmatrix} =
+\begin{pmatrix}
+R_11 & R_12 & R_13 & T_x \\
+R_21 & R_22 & R_23 & T_y \\
+R_31 & R_32 & R_33 & T_z \\
+0    & 0    & 0    & 1
+\end{pmatrix} =
+\begin{pmatrix}
+R & T \\
+0 & 1
+\end{pmatrix}
+$$
