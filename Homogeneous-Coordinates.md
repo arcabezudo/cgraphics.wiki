@@ -76,3 +76,25 @@ I_3 & T \\
 0   & 1
 \end{pmatrix}
 $$
+
+$$ P' =
+\begin{pmatrix}
+1 & 0 & 0 & T_x \\
+0 & 1 & 0 & T_y \\
+0 & 0 & 1 & T_z \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+x \\
+y \\
+z \\
+1
+\end{pmatrix} =
+\begin{pmatrix}
+x + T_x \\
+y + T_y \\
+z + T_z \\
+1
+\end{pmatrix} =
+P + T
+$$
