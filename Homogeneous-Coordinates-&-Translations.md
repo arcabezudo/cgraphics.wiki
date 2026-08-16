@@ -98,3 +98,12 @@ z + T_z \\
 \end{pmatrix} =
 P + T
 $$
+
+#### Combining Translations and Rotations:
+
+Order Matters, $TR  \neq RT$
+* It is most common to rotate first, then translate. Due to the fact that rotation is done about the origin.
+
+Used as the general form for rigid body transformations
+
+$$ P' = (TR)P = MP = RP + T $$
