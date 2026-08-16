@@ -77,7 +77,7 @@ I_3 & T \\
 \end{pmatrix}
 $$
 
-$$ P' =
+$$ P' = TP =
 \begin{pmatrix}
 1 & 0 & 0 & T_x \\
 0 & 1 & 0 & T_y \\
