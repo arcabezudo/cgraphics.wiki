@@ -16,24 +16,24 @@ $$\begin{pmatrix}
 x \\
 y \\
 z \\
-w
+\color{red}w
 \end{pmatrix} =
 \begin{pmatrix}
-1 & 0 & 0 & 5 \\
-0 & 1 & 0 & 0 \\
-0 & 0 & 1 & 0 \\
-0 & 0 & 0 & 1
+1 & 0 & 0 & \color{red}5 \\
+0 & 1 & 0 & \color{red}0 \\
+0 & 0 & 1 & \color{red}0 \\
+\color{red}0 & \color{red}0 & \color{red}0 & \color{red}1
 \end{pmatrix}
 \begin{pmatrix}
 x \\
 y \\
 z \\
-1
+\color{red}1
 \end{pmatrix} =
 \begin{pmatrix}
 x + 5\\
 y \\
 z \\
-1
+\color{red}1
 \end{pmatrix}
 $$
