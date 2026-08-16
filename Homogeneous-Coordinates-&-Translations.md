@@ -106,6 +106,8 @@ Order Matters, $TR  \neq RT$
 
 Used as the general form for rigid body transformations
 
+Case 1: Rotate First
+
 $$ P' = (TR)P = MP = RP + T $$
 
 $$ M =
@@ -130,5 +132,28 @@ R_{31} & R_{32} & R_{33} & T_z \\
 \begin{pmatrix}
 R & T \\
 0 & 1
+\end{pmatrix}
+$$
+
+Case 2: Translate First
+
+$$ P' = (RT)P = MP = R(P + T) = RP + RT $$
+
+$$ M =
+\begin{pmatrix}
+R_{11} & R_{12} & R_{13} & 0 \\
+R_{21} & R_{22} & R_{23} & 0 \\
+R_{31} & R_{32} & R_{33} & 0 \\
+0      & 0      & 0      & 1 
+\end{pmatrix} =
+\begin{pmatrix}
+1 & 0 & 0 & T_x \\
+0 & 1 & 0 & T_y \\
+0 & 0 & 1 & T_z \\
+0 & 0 & 0 & 1
+\end{pmatrix} =
+\begin{pmatrix}
+R_{3x3} & R_{3_3}T_{3x1} \\
+0_{1x3} & 1
 \end{pmatrix}
 $$
