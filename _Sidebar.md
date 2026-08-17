@@ -6,4 +6,5 @@
 06 - [Enter The Matrix](Enter-The-Matrix)\
 07 - [2D Transforms](2D-Transforms)\
 08 - [3D Rotations](3D-Rotations)\
-09 - [Homogeneous Coordinates & Translations](Homogeneous-Coordinates-&-Translations)
+09 - [Homogeneous Coordinates & Translations](Homogeneous-Coordinates-&-Translations)\
+10 - [Transforming Normals](Transforming-Normals)
