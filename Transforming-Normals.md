@@ -21,7 +21,7 @@ When transforming an object, the surface normal must be transformed appropriatel
 <br>
 <div align="center">
   <img src="https://math.hws.edu/graphicsbook/c7/normal-transform.png" width=600>
-  <p><em>Figure 2: Effects of transformation on Normal</em></p>
+  <p><em>Figure 2: Effects of a shear on Normal</em></p>
 </div>
 
 #### Normal Transform Equation
