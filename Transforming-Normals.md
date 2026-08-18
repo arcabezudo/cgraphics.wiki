@@ -17,4 +17,8 @@ When transforming an object, the surface normal becomes distorted. This is a con
   <p><em>Figure 2: Effects of transformation on Normal</em></p>
 </div>
 
+#### Correcting Normal after Transform
 
+Consider:
+
+$Transform -> Matrix(transform) and  normal -> Qn$       
