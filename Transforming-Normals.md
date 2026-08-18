@@ -37,8 +37,11 @@ Therefore:
 $$n^tt = 0$$
 $$(Qn)^t == n^t Q^t$$
 $$n^t Q^tMt = 0 => Q^tM = I$$
+$$ Q = (M^{-1})^t$$
 
 
-
+Applies to the upper 3 X 3 Matrix only.
+* doesn't apply to homogenous coordinates
+* doesn't apply to translation
 
        
