@@ -1,3 +1,1 @@
-<div align="center">
-  <img src="https://i.sstatic.net/zLvuW.png" >
-</div>
+![alt](https://csweb.wooster.edu/dbyrnes/cs300/Documents/CH5/Images/gluLookAt.gif)
