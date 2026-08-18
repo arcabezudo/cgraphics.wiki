@@ -49,7 +49,13 @@ $$(n′)^Tt′ = 0$$
 $$(Qn)^T = n^T Q^T$$
 $$n^T Q^T Mt = 0$$ 
 
-$$Q^{T}M = I$$
+
+$$
+(n')^{T}t' = 0
+\quad\Rightarrow\quad
+Q^{T}M = I
+$$
+
 $$Q^T = (M^{-1})$$
 $$Q = (M^{-1})^T$$
 
