@@ -1,1 +1,1 @@
-![alt](https://csweb.wooster.edu/dbyrnes/cs300/Documents/CH5/Images/gluLookAt.gif)
+<img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/40cec72b-706b-448b-a6fb-eadba45c893e" />
