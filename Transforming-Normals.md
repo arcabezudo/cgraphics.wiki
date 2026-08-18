@@ -40,13 +40,18 @@ So what is the matrix $Q$ ?
 Normal has to be 90 degrees with respect to the tangents. $(n′)^Tt′ = 0$
 
 Therefore:
+$$t′ = Mt$$
+$$n′ = Qn$$
 
-$$(n′)^Tt = 0$$
+$$(n′)^Tt′ = 0$$
 $$(Qn)^T = n^T Q^T$$
-$$n^T Q^T Mt = 0 => Q^{T}M = I$$
-$$ Q = (M^{-1})^T$$
+$$n^T Q^T Mt = 0$$ 
 
-$$ n′ = (M^{-1})^tn$$
+$$Q^{T}M = I$$
+$$Q^T = (M^{-1})$$
+$$Q = (M^{-1})^T$$
+
+$$n′ = (M^{-1})^tn$$
 
 Applies to the upper 3 X 3 Matrix only.
 * doesn't apply to homogenous coordinates
