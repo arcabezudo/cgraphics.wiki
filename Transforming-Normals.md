@@ -37,13 +37,13 @@ Normal should transform with a different matrix that can correctly transform it.
 
 So what is the matrix $Q$ ?
 
-Normal has to be 90 degrees with respect to the tangets. $n′^Tt′ = 0$
+Normal has to be 90 degrees with respect to the tangents. $(n′)^Tt′ = 0$
 
 Therefore:
 
-$$n′^Tt = 0$$
-$$(Qn)^T = n^TQ^T$$
-$$n^ Q^TMt = 0 => Q^TM = I$$
+$$(n′)^Tt = 0$$
+$$(Qn)^T = n^T Q^T$$
+$$n^T Q^T Mt = 0 => Q^{T}M = I$$
 $$ Q = (M^{-1})^T$$
 
 $$ n′ = (M^{-1})^tn$$
