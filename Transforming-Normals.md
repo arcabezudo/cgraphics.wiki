@@ -24,7 +24,7 @@ Consider:
 points on a surface and geometric locations around it
 
 Tangents are geometric locations on a surface. They transform the same way that surface transforms \
-Therefore Transforms of tangents occur using matrix multiplication. $t \rightarrow Mt$ \
+Therefore Transforms of tangents occur using matrix multiplication. $t \rightarrow Mt$
 
 Normals should transform with a different matrix that can correctly transform it. $n \rightarrow Qn$
 
