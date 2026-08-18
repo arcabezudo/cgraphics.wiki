@@ -40,6 +40,7 @@ So what is the matrix $Q$ ?
 Normal has to be 90 degrees with respect to the tangents. $(n′)^Tt′ = 0$
 
 Therefore:
+
 $$t′ = Mt$$
 $$n′ = Qn$$
 
