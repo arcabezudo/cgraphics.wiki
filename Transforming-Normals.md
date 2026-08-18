@@ -31,20 +31,20 @@ Consider:
 points on a surface and geometric locations around it
 
 Tangents are geometric locations on a surface. They transform the same way that surface transforms \
-Therefore Transforms of tangents occur using matrix multiplication. $t \rightarrow Mt$
+Therefore Transforms of tangents occur using matrix multiplication. $t′ = Mt$
 
-Normal should transform with a different matrix that can correctly transform it. $n \rightarrow Qn$
+Normal should transform with a different matrix that can correctly transform it. $n′ = Qn$
 
 So what is the matrix $Q$ ?
 
-Normal has to be 90 degrees with respect to the tangets. $n^tt = 0$
+Normal has to be 90 degrees with respect to the tangets. $n′^Tt′ = 0$
 
 Therefore:
 
-$$n^tt = 0$$
-$$(Qn)^t = n^t Q^t$$
-$$n^t Q^tMt = 0 => Q^tM = I$$
-$$ Q = (M^{-1})^t$$
+$$n′^Tt = 0$$
+$$(Qn)^T = n^TQ^T$$
+$$n^ Q^TMt = 0 => Q^TM = I$$
+$$ Q = (M^{-1})^T$$
 
 $$ n′ = (M^{-1})^tn$$
 
