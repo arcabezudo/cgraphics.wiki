@@ -9,7 +9,7 @@ An object that is perpendicular to a given object. In computer graphics, this wo
 </div>
 <br>
 
-When transforming an object, the surface normal becomes distorted. This is a consequence of the transformation. We must take steps to correct the normal.
+When transforming an object, the surface normal becomes distorted. This is a consequence of the transformation.
 
 <br>
 <div align="center">
@@ -17,8 +17,22 @@ When transforming an object, the surface normal becomes distorted. This is a con
   <p><em>Figure 2: Effects of transformation on Normal</em></p>
 </div>
 
-#### Correcting Normal after Transform
+#### Normal Transform Equation
 
 Consider:
 
-$Transform -> Matrix(transform) and  normal -> Qn$       
+points on a surface and geometric locations around it
+
+Tangents are geometric locations on a surface. They transform the same way that surface transforms \
+Therefore Transforms of tangents occur using matrix multiplication. $t \rightarrow Mt$ \
+
+Normals should transform with a different matrix that can correctly transform it. $n \rightarrow Qn$
+
+So what is the matrix $Q$ ?
+
+Normal has to be 90 degrees with respect to the tangets. $n^tt = 0$
+
+
+
+
+       
