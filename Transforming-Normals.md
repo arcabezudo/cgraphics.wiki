@@ -32,6 +32,12 @@ So what is the matrix $Q$ ?
 
 Normal has to be 90 degrees with respect to the tangets. $n^tt = 0$
 
+Therefore:
+
+$$n^tt = 0$$
+$$(Qn)^t == n^t Q^t$$
+$$n^t Q^tMt = 0 => Q^tM = I$$
+
 
 
 
