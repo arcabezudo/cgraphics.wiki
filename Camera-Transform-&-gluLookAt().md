@@ -11,8 +11,16 @@ Function call: `gluLookAt(eyex, eyey, eyez, centerx, centery, centerz, upx, down
 
 ### Steps
 
-1. Create a coordinate frame - 
+1. Create a coordinate frame
 2. Define a rotation matrix
 3. Apply appropriate translation for camera(eye) location 
 
+#### Create Coordinate Frame
 
+_See:_ [Constructing Orthonormal Coordinate Frames](Vectors-Orthonormal-Basis-Frames#constructing-an-orthonormal-coordinate-frames)
+
+What is $a$ and $b$?
+
+We need to position camera at origin, looking down the -Z direction. Hence vector $a$ is given by **eye - center**.
+
+vector $b$ is simply the up vector. 
