@@ -8,4 +8,4 @@
 08 - [3D Rotations](3D-Rotations)\
 09 - [Homogeneous Coordinates & Translations](Homogeneous-Coordinates-&-Translations)\
 10 - [Transforming Normals](Transforming-Normals)\
-11 - [Derivation of gluLookAt](Derivation-of-gluLookAt)
+11 - [Derivation of gluLookAt()](Derivation-of-gluLookAt())
