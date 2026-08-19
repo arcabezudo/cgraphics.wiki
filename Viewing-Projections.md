@@ -3,20 +3,23 @@
 </div>
 <br>
 
-In orthographic the edges of the cube remain parallel.
+#### Orthographic:
 
-In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world. 
+In orthographic the edges of the cube remain parallel. _See: Figure 1_
 
-As a rough guide you would use the following cameras for the following situations:
-
-Perspective:
-
-* Need to simulate a real world view
-* Scene needs to have depth
-* Commonly used in 3D games
-
-Orthograhpic:
-
+Useful in following situations:
 * Objects don’t need to have depth
 * Objects are flat
 * Commonly used in 2D games
+
+In orthographic the edges of the cube remain parallel.
+
+
+#### Perspective:
+
+In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world.  _See: Figure 1_
+
+Useful in following situations:
+* Need to simulate a real world view
+* Scene needs to have depth
+* Commonly used in 3D games
