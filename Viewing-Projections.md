@@ -8,14 +8,35 @@
 
 In orthographic the edges of the cube remain parallel. _See: Figure 1_
 
+Simplest form would be to project on x-y coordinates and drop z coordinate.
+
 Useful in following situations:
 * Objects don’t need to have depth
 * Objects are flat
 * Commonly used in 2D games
 
-In orthographic the edges of the cube remain parallel.
+General Orthographic Transformation:
 
+1) define axis of cube cuboid (left,right; top,bottom; near,far)
+2) translate cuboid to center 
+3) scale cuboid
+4) drop z coordinate
 
+$$M=
+\begin{pmatrix}
+\frac2{r-l} & 0           & 0           & 0 \\
+0           & \frac2{t-b} & 0           & 0 \\
+0           & 0           & \frac2{f-n} & 0 \\
+0           & 0           & 0           & 1
+\end{pmatrix}
+\begin{pmatrix}
+1 & 0 & 0 & -\frac{l+r}2 \\
+0 & 1 & 0 & -\frac{l+r}2 \\
+0 & 0 & 1 & -\frac{l+r}2 \\
+0 & 0 & 1 & -\frac{f+n}2
+\end{pmatrix}
+$$
+ 
 #### Perspective:
 
 In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world.  _See: Figure 1_
