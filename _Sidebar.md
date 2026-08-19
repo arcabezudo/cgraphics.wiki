@@ -8,5 +8,5 @@
 08 - [3D Rotations](3D-Rotations)\
 09 - [Homogeneous Coordinates & Translations](Homogeneous-Coordinates-&-Translations)\
 10 - [Transforming Normals](Transforming-Normals)\
-11   [Coordinate Frames & Rotations](Coordinate-Frames-&-Rotations)\
+11 - [Coordinate Frames & Rotation Matrices](Coordinate-Frames-&-Rotation-Matrices)\
 12 - [Camera Transform & gluLookAt()](Camera-Transform-&-gluLookAt())
