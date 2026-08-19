@@ -34,9 +34,9 @@ $$M=
 \end{pmatrix}
 \begin{pmatrix}
 1 & 0 & 0 & -\frac{l+r}2 \\
-0 & 1 & 0 & -\frac{l+r}2 \\
-0 & 0 & 1 & -\frac{l+r}2 \\
-0 & 0 & 1 & -\frac{f+n}2
+0 & 1 & 0 & -\frac{t+b}2 \\
+0 & 0 & 1 & -\frac{f+n}2 \\
+0 & 0 & 0 & 1
 \end{pmatrix}
 $$
  
