@@ -32,7 +32,7 @@ The same physical point can have different coordinates depending on which frame 
 
 Although the physical situation is equivalent, the mathematical interpretation is different. Frame rotation requires a different calculation.
 
-### Coordinate Frames reminder
+#### Coordinate Frames reminder
 
 Coordinate frames axes $\text{u,v,w}$ must have **unit length** and be mutually **perpendicular**
 
@@ -42,3 +42,9 @@ $$ \mathbf{ v \cdot w = 0}$$
 $$ \mathbf{ |u| == |v| == |w| == 1}$$
 
 _For more info see:_ [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basis-Frames)
+
+#### Rotation Matrix as a coordinate Frame reminder
+
+The rows of the rotation matrix are the axes of the new coordinate frame expressed in the old coordinate system.
+
+_For more info see:_ [3D Rotations](3D-Rotations)
