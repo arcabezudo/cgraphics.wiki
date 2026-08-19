@@ -22,6 +22,9 @@ General Orthographic Transformation:
 3) scale cuboid
 4) drop z coordinate
 
+$$ \text{matrix = scale X translation(centering)}$$
+
+$$M=ST$$
 $$M=
 \begin{pmatrix}
 \frac2{r-l} & 0           & 0           & 0 \\
