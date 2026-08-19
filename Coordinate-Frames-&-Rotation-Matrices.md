@@ -41,4 +41,4 @@ $$ \mathbf{ u \cdot w = 0}$$
 $$ \mathbf{ v \cdot w = 0}$$
 $$ \mathbf{ |u| == |v| == |w| == 1}$$
 
-See: Page 5 for more.
+See: 05 - [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basis-Frames) for more info
