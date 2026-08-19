@@ -33,5 +33,21 @@ _See:_ [Rotation Matrix as a Coordinate Frame](Coordinate-Frames-&-Rotation-Matr
 
 Translation must be applied first (to bring camera to origin) before rotation is applied.
 
+_See:_ (Combining Translations and Rotations)[Homogeneous-Coordinates-&-Translations#combining-translations-and-rotations]
 
+gluLookAt Final Form:
+
+$$\begin{pmatrix}
+U_x & U_y & U_z & 0 \\
+V_x & V_y & V_z & 0 \\
+W_x & W_y & W_z & 0 \\
+0   & 0   & 0   & 1
+\end{pmatrix}
+\begin{pmatrix}
+1 & 0 & 0 & -e_x \\
+0 & 1 & 0 & -e_y \\
+0 & 0 & 1 & -e_z \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+$$
 
