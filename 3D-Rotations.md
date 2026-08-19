@@ -63,6 +63,8 @@ W \cdot p
 \end{pmatrix}
 $$
 
+$$u = u_x X + u_y Y + u_z Z$$
+
 #### Non Commutativity
 
 The order of applying rotations matter in 3D rotations.
