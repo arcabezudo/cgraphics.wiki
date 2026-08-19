@@ -10,4 +10,4 @@
 10 - [Transforming Normals](Transforming-Normals)\
 11 - [Coordinate Frames & Rotation Matrices](Coordinate-Frames-&-Rotation-Matrices)\
 12 - [Camera Transform & gluLookAt()](Camera-Transform-&-gluLookAt())\
-13 - [Viewing Perspectives](Viewing-Perspectives)
+13 - [Viewing: Projections](Viewing:-Projections)
