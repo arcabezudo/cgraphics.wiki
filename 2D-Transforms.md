@@ -26,7 +26,7 @@ You can scale in the x or y directions
 Formula/Transform Matrix for scale:
 
 $$
-\operatorname{scale}(S_x,S_y) =
+S =
 \begin{bmatrix}
 S_x & 0 \\
 0   & S_y
@@ -36,7 +36,7 @@ $$
 Each coordinate is multiplied by the corresponding scale factor.
 
 $$
-\operatorname{scale}(S_x,S_y,S_z) =
+S =
 \begin{bmatrix}
 S_x & 0   & 0 \\
 0   & S_y & 0 \\
@@ -69,7 +69,7 @@ process that you take a rectangular shape and transform it into a paralleogram
 
 X = X + AY
 
-$$\operatorname{shear} =
+$$ S =
 \begin{bmatrix}
 1 & a \\
 0 & 1
