@@ -26,3 +26,12 @@ We need to position camera at origin, looking down the $-Z$ direction. Hence vec
 vector $b$ is simply the up vector. 
 
 #### Define Rotation Matrix
+
+_See:_ [Rotation Matrix as a Coordinate Frame](Coordinate-Frames-&-Rotation-Matrices#rotation-matrix-as-a-coordinate-frame-reminder)
+
+#### Apply appropriate translation for camera(eye) location 
+
+Translation must be applied first (to bring camera to origin) before rotation is applied.
+
+
+
