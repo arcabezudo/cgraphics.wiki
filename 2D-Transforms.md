@@ -11,10 +11,10 @@ Teapot Model Example:
 * Want to scale it to make it bigger or smaller
 
 #### Overview of Transform Object
-Object in model coordinates \
-transform the object into world coordinates \
-represent points on object as vectors \
-multiply vectors by matrices which correspond to different coordinations
+1. Object in model coordinates
+2. transform the object into world coordinates
+3. represent points on object as vectors
+4. multiply vectors by matrices which correspond to different coordinations
 
 ### 2D Transformation Types:
 Rotation, Scale, and Shear
@@ -25,7 +25,8 @@ You can scale in the x or y directions
 
 Formula/Transform Matrix for scale:
 
-$$ Scale\mathbf{(S_x,S_y)} =
+$$
+\operatorname{scale}(S_x,S_y) =
 \begin{bmatrix}
 S_x & 0 \\
 0   & S_y
@@ -34,7 +35,8 @@ $$
 
 Each coordinate is multiplied by the corresponding scale factor.
 
-$$ Scale\mathbf{(S_x,S_y,S_z)} =
+$$
+\operatorname{scale}(S_x,S_y,S_z) =
 \begin{bmatrix}
 S_x & 0   & 0 \\
 0   & S_y & 0 \\
@@ -67,7 +69,7 @@ process that you take a rectangular shape and transform it into a paralleogram
 
 X = X + AY
 
-$$ Shear =
+$$\operatorname{shear} =
 \begin{bmatrix}
 1 & a \\
 0 & 1
@@ -85,7 +87,8 @@ $$
 
 #### Rotations
 * Linear
-* Commutative (only in 2D)
+* Rotations in 2D are commutative
+* Rotations in 3D are generally not commutative
 
 $$R(θ)(A+B)=R(θ)A+R(θ)B$$
 
@@ -107,7 +110,9 @@ $$
 
 * rotations are orthogonal
 
-$$ {R^T}R = I $$ 
+$$ 
+R^{T}R = I 
+$$ 
 <br>
 
 $$\begin{bmatrix}
@@ -126,12 +131,14 @@ $$
 
 * Constructing Rotation Matrix from Angles
 
+For 2D rotations:
+
 $$ R(\theta_1 + \theta_2) = R(\theta_1)R(\theta_2) $$
 
 
 ### Composing Transforms
 
-* Combining to transforms
+* Combining two transforms
 * E.g first scale by 2, then rotate by 45 degrees
 * Not Commutative
 * order of operation is right to left. right most transform acts on data first.
@@ -143,20 +150,51 @@ $$ x_3 = Rx_2 $$
 
 * Associative
 
-$$ x_3 = R(Sx_1) = (RS)x_1 $$ 
+$$
+x_3 = R(Sx_1) = (RS)x_1
+$$
 
 * Not Commutative
 
-$$ \mathbf x_3 \neq SRX_1 $$
+$$
+RS \neq SR
+$$
 
 #### Inverting Composing Transforms
 
 * Option 1: Find the matrix composition, then invert it.
 * Option 2: Invert each transform, then swap the order you would have applied if doing a normal transform.
 
-$$\mathbf {M = M_1M_2M_3}$$
+$$M = M_1M_2M_3$$
 
-$$M^{-1} = M^{-1}_3M^{-1}_2M^{-1}_1$$
 
-$$M^{-1}M = M^{-1}_3(M^{-1}_2(M^{-1}_1M_1)M_2)M_3$$
+$$
+M^{-1} = M_3^{-1}M_2^{-1}M_1^{-1}
+$$
+
+$$
+M^{-1}M
+=
+(M_3^{-1}M_2^{-1}M_1^{-1})
+(M_1M_2M_3)
+$$
+
+$$
+=
+M_3^{-1}M_2^{-1}
+(M_1^{-1}M_1)
+M_2M_3
+$$
+
+$$
+=
+M_3^{-1}M_2^{-1}M_2M_3
+$$
+
+$$
+=
+M_3^{-1}M_3
+=
+I
+$$
 
