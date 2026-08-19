@@ -1,2 +1,44 @@
 _A transformation can either move an object in a fixed coordinate system, or change the coordinate system in which the object is described._
 
+### What is a coordinate frame?
+
+A coordinate frame consists of:
+
+* an origin
+* an x-axis
+* a y-axis
+* a z-axis
+
+For example, the world frame:
+
+$$ \text{O,X,Y,Z}$$
+
+In computer graphics, there can me multiple coordinate frames that represent different things.
+
+World frame
+
+$$\text{(X,Y,Z)}$$
+
+Camera frame
+
+$$\text{(u,v,w)}$$
+
+
+The same physical point can have different coordinates depending on which frame we use.
+
+### Moving a point vs. changing the coordinate frame
+
+<img width="871" height="458" alt="image" src="https://github.com/user-attachments/assets/053110f3-4c36-4751-8576-99714133bd9b" />
+
+Although the physical situation is equivalent, the mathematical interpretation is different. Frame rotation requires a different calculation.
+
+### coordinate frames reminder
+
+Coordinate frames axes $\text{u,v,w}$ must have **unit length** and be mutually **perpendicular**
+
+$$ \mathbf{ u \cdot v = 0}$$
+$$ \mathbf{ u \cdot w = 0}$$
+$$ \mathbf{ v \cdot w = 0}$$
+$$ \mathbf{ |u| == |v| == |w| == 1}$$
+
+See: Page 5 for more.
