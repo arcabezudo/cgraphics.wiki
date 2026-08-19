@@ -33,7 +33,7 @@ R_x = \begin{pmatrix}
 
 * 3 orthonormal vectors can construct rotation matrix
 * Each row of the the rotation matrix is 1 of the 3 unit vectors of new coordinate frame
-* In essence it is really just projections of point(vector) P intnew coord frame
+* In essence it is really just projections of point(vector) P into a new coordinate frame
 * New coordinate frame $uvw$ taken to cartesian components $xyz$
 * inverse or transpose takes $xyz$ cartesian to $uvw$
 
