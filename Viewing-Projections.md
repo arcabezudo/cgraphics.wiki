@@ -39,7 +39,28 @@ $$M=
 0 & 0 & 0 & 1
 \end{pmatrix}
 $$
- 
+
+$$=
+\begin{pmatrix}
+\frac2{r-l} & 0           & 0           & -\frac{l+r}2 \\
+0           & \frac2{t-b} & 0           & -\frac{t+b}2 \\
+0           & 0           & \frac2{f-n} & -\frac{f+n}2 \\
+0           & 0           & 0           & 1
+\end{pmatrix}
+$$
+
+When looking down the center we look down -z, f and n are negative (n>f)
+OpenGL convention - specify n and f as positive values. negate internally.
+
+$$glOrtho =
+\begin{pmatrix}
+\frac2{r-l} & 0           & 0           & -\frac{l+r}2 \\
+0           & \frac2{t-b} & 0           & -\frac{t+b}2 \\
+0           & 0           &\color{red}\frac{-2}{f-n} & -\frac{f+n}2 \\
+0           & 0           & 0           & 1
+\end{pmatrix}
+$$
+
 #### Perspective:
 
 In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world.  _See: Figure 1_
