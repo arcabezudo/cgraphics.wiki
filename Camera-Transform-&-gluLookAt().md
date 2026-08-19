@@ -52,9 +52,9 @@ W_x & W_y & W_z & 0 \\
 $$
 
 $$\begin{pmatrix}
-U_x & U_y & U_z & - U_x e_x - U_y e_y - U_z e_z \\
-V_x & V_y & V_z & - V_x e_x - V_y e_y - V_z e_z \\
-W_x & W_y & W_z & - W_x e_x - W_y e_y - W_z e_z \\
+U_x & U_y & U_z & -U_xe_x -U_ye_y -U_ze_z \\
+V_x & V_y & V_z & -V_xe_x -V_ye_y -V_ze_z \\
+W_x & W_y & W_z & -W_xe_x -W_ye_y -W_ze_z \\
 0   & 0   & 0   & 1
 \end{pmatrix}
 $$
