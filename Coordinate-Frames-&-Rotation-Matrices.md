@@ -47,4 +47,4 @@ _For more info see:_ [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basi
 
 The rows of the rotation matrix are the axes of the new coordinate frame expressed in the old coordinate system.
 
-_For more info see:_ [3D Rotations](3D-Rotations)
+_For more info see:_ [3D Rotations](Geometric-Interpretation-of-3D-Rotations)
