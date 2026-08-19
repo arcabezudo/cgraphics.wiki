@@ -1,5 +1,5 @@
-<div align="center">
-  <img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/40cec72b-706b-448b-a6fb-eadba45c893e" />
+<div align-items: center; gap: 8px;">
+  <img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/40cec72b-706b-448b-a6fb-eadba45c893e">
   <em>Figure 1</em>
 </div>
 <br>
