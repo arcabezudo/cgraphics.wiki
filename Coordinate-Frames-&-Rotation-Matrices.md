@@ -30,7 +30,7 @@ The same physical point can have different coordinates depending on which frame 
 
 <img width="871" height="458" alt="image" src="https://github.com/user-attachments/assets/053110f3-4c36-4751-8576-99714133bd9b" />
 
-Although the physical situation is equivalent, the mathematical interpretation is different. Frame rotation requires a different calculation.
+Although the physical situation is equivalent, the mathematical interpretation is different.
 
 #### Coordinate Frames reminder
 
