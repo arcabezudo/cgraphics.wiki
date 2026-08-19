@@ -21,6 +21,6 @@ _See:_ [Constructing Orthonormal Coordinate Frames](Vectors-Orthonormal-Basis-Fr
 
 What is $a$ and $b$?
 
-We need to position camera at origin, looking down the -Z direction. Hence vector $a$ is given by **eye - center(_at_ in figure 1)**.
+We need to position camera at origin, looking down the $-Z$ direction. Hence vector $a$ is given by **eye - center(_at_ in figure 1)**.
 
 vector $b$ is simply the up vector. 
