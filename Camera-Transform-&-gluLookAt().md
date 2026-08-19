@@ -33,7 +33,7 @@ _See:_ [Rotation Matrix as a Coordinate Frame](Coordinate-Frames-&-Rotation-Matr
 
 Translation must be applied first (to bring camera to origin) before rotation is applied.
 
-_See:_ (Combining Translations and Rotations)[Homogeneous-Coordinates-&-Translations#combining-translations-and-rotations]
+_See:_ [Combining Translations and Rotations](Homogeneous-Coordinates-&-Translations#combining-translations-and-rotations)
 
 gluLookAt Final Form:
 
