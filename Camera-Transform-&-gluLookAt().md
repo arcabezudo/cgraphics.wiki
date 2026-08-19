@@ -35,7 +35,7 @@ Translation must be applied first (to bring camera to origin) before rotation is
 
 _See:_ [Combining Translations and Rotations](Homogeneous-Coordinates-&-Translations#combining-translations-and-rotations)
 
-gluLookAt Final Form:
+**gluLookAt Final Form:**
 
 $$\begin{pmatrix}
 U_x & U_y & U_z & 0 \\
@@ -48,6 +48,14 @@ W_x & W_y & W_z & 0 \\
 0 & 1 & 0 & -e_y \\
 0 & 0 & 1 & -e_z \\
 0 & 0 & 0 & 1
+\end{pmatrix}
+$$
+
+$$\begin{pmatrix}
+U_x & U_y & U_z & -U_x e_x - U_y e_y - U_z e_z \\
+V_x & V_y & V_z & -V_x e_x - V_y e_y - V_z e_z \\
+W_x & W_y & W_z & -W_x e_x - W_y e_y - W_z e_z \\
+0   & 0   & 0   & 1
 \end{pmatrix}
 $$
 
