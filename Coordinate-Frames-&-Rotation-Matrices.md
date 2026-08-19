@@ -48,3 +48,9 @@ _For more info see:_ [Vectors Orthonormal Basis Frames](Vectors-Orthonormal-Basi
 The rows of the rotation matrix are the axes of the new coordinate frame expressed in the old coordinate system.
 
 _For more info see:_ [Geometric Interpretation of 3D Rotations](3D-Rotations#geometric-interpretation-of-3d-rotations)
+
+We can therefore describe a camera using a coordinate frame consisting of three orthonormal axes:
+
+$$\text{(u,v,w)}$$
+
+Once we know those axes and the camera's position, we can construct a matrix that converts world coordinates into camera coordinates.
