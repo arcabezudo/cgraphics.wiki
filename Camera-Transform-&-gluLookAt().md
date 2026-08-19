@@ -1,8 +1,7 @@
-<div style="display: flex; align-items: center;>
-  <img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/40cec72b-706b-448b-a6fb-eadba45c893e">
-  <em style="margin-left: 10px;>Figure 1</em>
-</div>
-<br>
+<p align="center">
+  <img width="600" height="427" alt="image" src="https://github.com/user-attachments/assets/40cec72b-706b-448b-a6fb-eadba45c893e"><br>
+  <em>Figure 1</em>
+</p>
 
 The OpenGL function `gluLookAt()` defines the viewing camera. It is fundamental in how we see images. The camera is at eye, looking at center, with an up direction.
 
