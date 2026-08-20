@@ -71,8 +71,8 @@ The resulting projected point is therefore:
 $$
 P'=
 \begin{bmatrix}
-d\frac{x}{z}\
-d\frac{y}{z}\
+d\frac{x}{z} \\
+d\frac{y}{z} \\
 d
 \end{bmatrix}
 $$
