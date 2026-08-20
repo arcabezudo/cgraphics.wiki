@@ -12,6 +12,11 @@ Useful in following situations:
 
 ## Basic Idea
 
+<div align="center">
+  <img width="587" height="268" alt="image" src="https://github.com/user-attachments/assets/abcdf557-829d-4fee-8572-f83d909fe7cf" />
+</div>
+<br>
+
 Consider a camera looking down the (z)-axis.
 
 The camera/eye is the **center of projection**. A point in 3D space is projected onto a **plane of projection**.
