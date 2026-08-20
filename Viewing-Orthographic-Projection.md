@@ -61,13 +61,3 @@ $$glOrtho =
 \end{pmatrix}
 $$
 
-### Perspective Projection:
-
-In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world.  _See: Figure 1_
-
-Most common projection system used in computer graphics, scene visualization, art, and 3D games
-
-Useful in following situations:
-* Need to simulate a real world view
-* Scene needs to have depth
-
