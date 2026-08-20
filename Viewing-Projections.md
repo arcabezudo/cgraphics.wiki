@@ -4,7 +4,7 @@
 </div>
 <br>
 
-#### Orthographic:
+### Orthographic Projection:
 
 In orthographic the edges of the cube remain parallel. _See: Figure 1_
 
@@ -15,7 +15,7 @@ Useful in following situations:
 * Objects are flat
 * Commonly used in 2D games
 
-General Orthographic Transformation:
+#### General Orthographic Transformation:
 
 1) define axis of cube cuboid (left,right; top,bottom; near,far)
 2) translate cuboid to center 
@@ -61,11 +61,13 @@ $$glOrtho =
 \end{pmatrix}
 $$
 
-#### Perspective:
+### Perspective Projection:
 
 In the perspective render the cubes appear to be moving further away, have depth, and resemble how we would see them in the real world.  _See: Figure 1_
+
+Most common projection system used in computer graphics, scene visualization, art, and 3D games
 
 Useful in following situations:
 * Need to simulate a real world view
 * Scene needs to have depth
-* Commonly used in 3D games
+
