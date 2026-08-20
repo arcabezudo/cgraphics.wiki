@@ -18,7 +18,7 @@ Useful in following situations:
 </div>
 <br>
 
-Consider a camera looking down the (z)-axis.
+Consider a camera looking down the $(z)$-axis.
 
 The camera/eye is the **center of projection**. A point in 3D space is projected onto a **plane of projection**.
 
@@ -28,7 +28,7 @@ $$
 P=(x,y,z)
 $$
 
-and the projection plane is located a distance (d) from the camera.
+and the projection plane is located a distance $(d)$ from the camera.
 
 The projected point will be:
 
@@ -38,7 +38,7 @@ $$
 
 The important observation is that the triangles formed by the point, the camera, and the projection plane are **similar triangles**.
 
-### Projecting the (x) coordinate
+### Projecting the $(x)$ coordinate
 
 From the similar triangles:
 
@@ -52,7 +52,7 @@ $$
 x'=d\frac{x}{z}
 $$
 
-### Projecting the (y) coordinate
+### Projecting the $(y)$ coordinate
 
 Similarly:
 
@@ -77,7 +77,7 @@ d
 \end{bmatrix}
 $$
 
-The important part is that **(x) and (y) are divided by (z)**.
+The important part is that **$(x)$ and $(y)$ are divided by $(z)$**.
 
 This is what causes distant objects to appear smaller.
 
@@ -93,7 +93,7 @@ $$
 x'=d\frac{x}{z}
 $$
 
-As (z) increases, the magnitude of (x') decreases.
+As $(z)$ increases, the magnitude of $(x')$ decreases.
 
 For example, if the distance from the camera doubles:
 
@@ -161,7 +161,7 @@ $$
 \end{bmatrix}
 $$
 
-The lecture specifically points out that the (z) coordinate is negated because the focal plane is located at (-d), and that the resulting (w) coordinate is no longer (1).
+The $(z)$ coordinate is negated because the focal plane is located at $(-d)$, and that the resulting $(w)$ coordinate is no longer $(1)$.
 
 ---
 
