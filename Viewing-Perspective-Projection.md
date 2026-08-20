@@ -130,9 +130,9 @@ The projection matrix from the lecture is:
 $$
 P=
 \begin{bmatrix}
-1 & 0 & 0 & 0\
-0 & 1 & 0 & 0\
-0 & 0 & 1 & 0\
+1 & 0 & 0            & 0 \\
+0 & 1 & 0            & 0 \\
+0 & 0 & 1            & 0 \\
 0 & 0 & -\frac{1}{d} & 0
 \end{bmatrix}
 $$
@@ -165,9 +165,9 @@ Multiply the projection matrix by the point:
 
 $$
 \begin{bmatrix}
-1 & 0 & 0 & 0\
-0 & 1 & 0 & 0\
-0 & 0 & 1 & 0\
+1 & 0 & 0            & 0 \\
+0 & 1 & 0            & 0 \\
+0 & 0 & 1            & 0 \\
 0 & 0 & -\frac{1}{d} & 0
 \end{bmatrix}
 \begin{bmatrix}
@@ -242,9 +242,9 @@ Therefore:
 $$
 P'=
 \begin{bmatrix}
--d\frac{x}{z}\
--d\frac{y}{z}\
--d\
+-d\frac{x}{z} \\
+-d\frac{y}{z} \\
+-d \\
 1
 \end{bmatrix}
 $$
