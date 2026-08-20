@@ -171,9 +171,9 @@ $$
 0 & 0 & -\frac{1}{d} & 0
 \end{bmatrix}
 \begin{bmatrix}
-x\
-y\
-z\
+x \\
+y \\
+z \\
 1
 \end{bmatrix}
 $$
@@ -182,9 +182,9 @@ The result is:
 
 $$
 \begin{bmatrix}
-x\
-y\
-z\
+x \\
+y \\
+z \\
 -\frac{z}{d}
 \end{bmatrix}
 $$
