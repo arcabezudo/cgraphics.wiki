@@ -4,6 +4,10 @@ Perspective projection is the process of projecting a 3D object onto a 2D image 
 
 It is the most common type of projection used in computer graphics. Objects that are farther away from the camera appear smaller, and parallel lines can appear to converge toward a single point.
 
+Useful in following situations:
+* Need to simulate a real world view
+* Scene needs to have depth
+
 ---
 
 ## Basic Idea
