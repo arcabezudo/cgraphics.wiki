@@ -13,7 +13,8 @@ Useful in following situations:
 ## Basic Idea
 
 <div align="center">
-  <img width="587" height="268" alt="image" src="https://github.com/user-attachments/assets/abcdf557-829d-4fee-8572-f83d909fe7cf" />
+  <img width="587" height="268" alt="image" src="https://github.com/user-attachments/assets/abcdf557-829d-4fee-8572-f83d909fe7cf" /><p>
+  <em>Figure 1: Overhead View of Screen</em>
 </div>
 <br>
 
