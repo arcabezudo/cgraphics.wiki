@@ -271,7 +271,7 @@ $$
 y'=-d\frac{y}{z}
 $$
 
-A normal (3\times3) or (4\times4) affine transformation matrix cannot directly perform this division.
+A normal $(3\times3)$ or $(4\times4)$ affine transformation matrix cannot directly perform this division.
 
 Homogeneous coordinates provide a way to represent the transformation as a matrix multiplication followed by a **perspective divide**.
 
