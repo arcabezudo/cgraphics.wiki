@@ -143,6 +143,8 @@ $$
 
 The aspect ratio therefore controls how much wider the horizontal viewing angle is compared with the vertical viewing angle.
 
+Note: ```gluPerspective()``` Takes in fovy and aspect ratio, which is enough to contstuct the needd projection matrix. Fov_x is shown here simply to help in our intuition.
+
 ---
 
 # 4. Perspective Projection Matrix
