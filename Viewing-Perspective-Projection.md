@@ -293,41 +293,6 @@ $$
 
 The projection matrix produces the appropriate (w) value, and dividing by (w) introduces the required division by depth.
 
----
-
-# Viewing Frustum
-
-Perspective projection can also be visualized as a **viewing frustum**.
-
-Instead of every point being projected onto an infinite plane, the camera defines a finite volume of visible space.
-
-This volume is bounded by:
-
-* Left plane
-* Right plane
-* Top plane
-* Bottom plane
-* Near plane
-* Far plane
-
-The lecture concludes by connecting perspective projection to the concept of the **viewing frustum**.
-
-The frustum looks roughly like a truncated pyramid:
-
-```text
-             Far Plane
-        ┌───────────────┐
-         \             /
-          \           /
-           \         /
-            \       /
-             \     /
-              \   /
-               \ /
-            Near Plane
-```
-
-Objects inside this volume can potentially appear in the final image.
 
 ---
 
