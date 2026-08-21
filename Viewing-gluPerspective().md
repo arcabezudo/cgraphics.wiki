@@ -345,21 +345,14 @@ $$
 The perspective divide gives:
 
 $$
-z_{ndc}
-=======
-
-\frac{Az+B}{-z}
+z_{ndc} = \frac{Az+B}{-z}
 $$
 
 which can be rewritten as:
 
 $$
 \boxed{
-z_{ndc}
-=======
-
--A-\frac{B}{z}
-}
+z_{ndc} = -A-\frac{B}{z} }
 $$
 
 Notice that this is **not a linear function of $z$**.
