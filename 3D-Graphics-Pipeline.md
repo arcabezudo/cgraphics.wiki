@@ -20,35 +20,26 @@ creating realistic images given the geometry and animation of an object.
 
 The overall sequence is:
 
-$$\text{Model Coordinates}$$
-$$↓$$
-
-$$**Model Transformation**$$
-
-$$↓$$
-
-$$\text{World Coordinates}$$
-$$↓$$
-
-$$**Camera Transformation (gluLookAt)**$$
-
-$$↓$$
-
-$$\text{Eye Coordinates}$$
-$$↓$$
-
-$$ **Perspective Transformation (`gluPerspective`)** $$
-
-$$↓$$
-
-$$\text{Clip / NDC Coordinates}$$
-$$↓$$
-
-$$**Viewport Transformation**$$
-
-$$↓$$
-
-$$\text{Screen / Window Coordinates}$$
-$$↓$$
-
-$$**Rasterization**$$
+$$
+\begin{gathered}
+\text{Model Coordinates} \\
+\downarrow \\
+\mathbf{\text{Model Transformation}} \\
+\downarrow \\
+\text{World Coordinates} \\
+\downarrow \\
+\textbf{Camera Transformation (gluLookAt)} \\
+\downarrow \\
+\text{Eye Coordinates} \\
+\downarrow \\
+\textbf{Perspective Transformation (gluPerspective)} \\
+\downarrow \\
+\text{Clip / NDC Coordinates} \\
+\downarrow \\
+\textbf{Viewport Transformation} \\
+\downarrow \\
+\text{Screen / Window Coordinates} \\
+\downarrow \\
+\textbf{Rasterization}
+\end{gathered}
+$$
