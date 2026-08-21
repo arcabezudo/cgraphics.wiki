@@ -441,7 +441,8 @@ More precision is concentrated near the **near clipping plane**, while less prec
 
 This allows a depth buffer to represent a very large range of distances, but it can also cause depth-buffer precision problems when the near plane is extremely close to the camera and the far plane is extremely distant.
 
-The lecture specifically warns against setting:
+
+$$\large \textcolor{red}{\textbf{WARNING}} \textbf{ against setting:}$$
 
 $$
 zNear=0
