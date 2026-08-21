@@ -143,20 +143,20 @@ $$
 
 The aspect ratio therefore controls how much wider the horizontal viewing angle is compared with the vertical viewing angle.
 
-Note: ```gluPerspective()``` Takes in fovy and aspect ratio, which is enough to contstuct the needd projection matrix. Fov_x is shown here simply to help in our intuition.
+Note: ```gluPerspective()``` Takes in fovy and aspect ratio, which is enough to contstuct the needed projection matrix. Fov_x is shown here simply to help in our intuition.
 
 ---
 
-# 4. Perspective Projection Matrix
+## Perspective Projection Matrix
 
 The perspective projection can initially be represented as:
 
 $$
 P=
 \begin{bmatrix}
-\frac{1}{aspect} & 0 & 0 & 0\
-0 & 1 & 0 & 0\
-0 & 0 & 1 & 0\
+\frac{1}{aspect} & 0 & 0 & 0 \\
+0 & 1 & 0            & 0 \\
+0 & 0 & 1            & 0 \\
 0 & 0 & -\frac{1}{d} & 0
 \end{bmatrix}
 $$
@@ -172,9 +172,9 @@ The matrix transforms the eye-space point:
 
 $$
 \begin{bmatrix}
-x\
-y\
-z\
+x \\
+y \\
+z \\
 1
 \end{bmatrix}
 $$
@@ -183,9 +183,9 @@ into:
 
 $$
 \begin{bmatrix}
-\frac{x}{aspect}\
-y\
-z\
+\frac{x}{aspect} \\
+y \\
+z \\
 -\frac{z}{d}
 \end{bmatrix}
 $$
@@ -193,35 +193,23 @@ $$
 After the **perspective divide**, each component is divided by the resulting $w$ coordinate:
 
 $$
-x_{ndc}
-=======
-
-\frac{x/aspect}{-z/d}
+x_{ndc} = \frac{x/aspect}{-z/d}
 $$
 
 $$
-y_{ndc}
-=======
-
-\frac{y}{-z/d}
+y_{ndc} = \frac{y}{-z/d}
 $$
 
 Therefore:
 
 $$
-x_{ndc}
-=======
-
--\frac{dx}{aspect;z}
+x_{ndc} = -\frac{dx}{aspect;z}
 $$
 
 and:
 
 $$
-y_{ndc}
-=======
-
--\frac{dy}{z}
+y_{ndc} = -\frac{dy}{z}
 $$
 
 This is the perspective effect: the projected coordinates depend on the point's distance from the camera.
