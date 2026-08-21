@@ -60,8 +60,6 @@ Instead of every point being projected onto an infinite plane, the camera define
 <br>
 
 
-# 2. Field of View
-
 The projection plane is determined by the camera's field of view.
 
 `gluPerspective` specifies the **vertical** field of view as `fovy`.
@@ -98,7 +96,7 @@ A smaller field of view produces a narrower viewing angle, while a larger field 
 
 ---
 
-# 3. Aspect Ratio
+## Aspect Ratio
 
 The aspect ratio describes the shape of the projection plane:
 
@@ -127,13 +125,7 @@ Because `fovy` specifies the **vertical** field of view, the horizontal field of
 
 The relationship is:
 
-$$
-\tan\left(\frac{fov_x}{2}\right)
-================================
-
-aspect\cdot
-\tan\left(\frac{fovy}{2}\right)
-$$
+$$\tan\left(\frac{fov_x}{2}\right) =aspect \cdot \tan\left(\frac{fovy}{2}\right)$$
 
 Thus:
 
@@ -147,6 +139,7 @@ aspect\cdot
 \right)
 }
 $$
+
 
 The aspect ratio therefore controls how much wider the horizontal viewing angle is compared with the vertical viewing angle.
 
