@@ -51,7 +51,7 @@ Instead of every point being projected onto an infinite plane, the camera define
 
 ---
 
-#### Field of View in the $(Y)$-direction (fovy)
+### Field of View in the $(Y)$-direction (fovy)
 
 <div align="center">
   <img width="600" alt="XMDwq" src="https://github.com/user-attachments/assets/7b023bd8-8487-454c-a44e-f178d00fd443" /><p>
@@ -59,7 +59,9 @@ Instead of every point being projected onto an infinite plane, the camera define
 </div>
 <br>
 
-#### Z mapping derivation
+---
+
+### Z mapping derivation
 
 $$
 \begin{pmatrix}
@@ -73,65 +75,7 @@ z & 1
 Az + B \\
 -z
 \end{pmatrix}
-
-
-# Perspective Projection
-
-
-
----
-
-## 1. Perspective Projection
-
-Unlike orthographic projection, perspective projection causes objects farther from the camera to appear smaller.
-
-Consider a point in eye space:
-
 $$
-P=(x,y,z)
-$$
-
-In the OpenGL camera coordinate system, visible objects are located along the **negative Z axis**, so a point in front of the camera has:
-
-$$
-z < 0
-$$
-
-The basic perspective projection can be derived using similar triangles.
-
-### Similar Triangles
-
-Suppose the projection plane is a distance $d$ from the camera.
-
-For the horizontal coordinate:
-
-$$
-\frac{x'}{d}=\frac{x}{-z}
-$$
-
-Therefore:
-
-$$
-x'=-\frac{dx}{z}
-$$
-
-Similarly, for the vertical coordinate:
-
-$$
-y'=-\frac{dy}{z}
-$$
-
-The important part is the division by $z$:
-
-$$
-x' \propto \frac{x}{-z}
-$$
-
-$$
-y' \propto \frac{y}{-z}
-$$
-
-As $|z|$ increases, the projected coordinates become smaller. This is the mathematical basis of perspective.
 
 ---
 
