@@ -24,19 +24,19 @@ $$
 \begin{gathered}
 \text{Model Coordinates} \\
 \downarrow \\
-\mathbf{\text{Model Transformation}} \\
+\large{\text{Model Transformation}} \\
 \downarrow \\
 \text{World Coordinates} \\
 \downarrow \\
-\textbf{Camera Transformation (gluLookAt)} \\
+\large{\textbf{Camera Transformation (gluLookAt)}} \\
 \downarrow \\
 \text{Eye Coordinates} \\
 \downarrow \\
-\textbf{Perspective Transformation (gluPerspective)} \\
+\large{\textbf{Perspective Transformation (gluPerspective)}} \\
 \downarrow \\
 \text{Clip / NDC Coordinates} \\
 \downarrow \\
-\textbf{Viewport Transformation} \\
+\large{\textbf{Viewport Transformation}} \\
 \downarrow \\
 \text{Screen / Window Coordinates} \\
 \downarrow \\
