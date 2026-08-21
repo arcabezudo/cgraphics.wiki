@@ -25,9 +25,9 @@ The perspective projection transforms coordinates from **eye space** into a form
 
 ### Viewing Frustrum
 
-A frustrum is the base part of a solid cone or pyramid left over when you cut off the top tip with a plane parallel to the base.
+Perspective projection can be visualized as a viewing frustum. 
 
-The frustum looks roughly like a truncated pyramid:
+A frustrum is the base part of a solid cone or pyramid left over when you cut off the top tip with a plane parallel to the base:
 
 ```text
              Far Plane
@@ -41,13 +41,15 @@ The frustum looks roughly like a truncated pyramid:
             Near Plane
 ```
 
-A viewing frustum is the 3D region of space in a virtual world that a camera can see and render on a screen.
+The viewing frustum is the 3D region of space in a virtual world that a camera can see and render on a screen.
 
-Perspective projection can be visualized as a viewing frustum. Instead of every point being projected onto an infinite plane, the camera defines a finite volume of visible space.
+Instead of every point being projected onto an infinite plane, the camera defines a finite volume of visible space.
 
-**The Camera Point:** The camera position (or eye point) sits at the imaginary peak or apex of the full pyramid, which is behind the near plane. \
-**The Rendered Space:** Any geometry located between the camera origin and the near plane falls outside the valid rendering volume and gets clipped. \
-**The Boundary Planes:** The complete bounding volume relies on six specific boundaries: the left, right, top, bottom, **near**, and **far planes**.
+* **The Camera Point:** The camera position (or eye point) sits at the imaginary peak or apex of the full pyramid, which is behind the near plane.
+* **The Rendered Space:** Any geometry located between the camera origin and the near plane falls outside the valid rendering volume and gets clipped.
+* **The Boundary Planes:** The complete bounding volume relies on six specific boundaries: the left, right, top, bottom, **near**, and **far planes**.
+
+---
 
 #### Field of View in the $(Y)$-direction (fovy)
 
