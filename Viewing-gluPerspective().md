@@ -29,5 +29,17 @@ A viewing frustum is the 3D region of space in a virtual world that a camera can
 </div>
 <br>
 
+#### Z mapping derivation
 
-
+$$
+\begin{pmatrix}
+A  & B \\
+-1 & 0
+\end{pmatrix}
+\begin{pmatrix}
+z & 1
+\end{pmatrix} =
+\begin{pmatrix}
+Az + B \\
+-z
+\end{pmatrix}
