@@ -59,25 +59,6 @@ Instead of every point being projected onto an infinite plane, the camera define
 </div>
 <br>
 
----
-
-### Z mapping derivation
-
-$$
-\begin{pmatrix}
-A  & B \\
--1 & 0
-\end{pmatrix}
-\begin{pmatrix}
-z & 1
-\end{pmatrix} =
-\begin{pmatrix}
-Az + B \\
--z
-\end{pmatrix}
-$$
-
----
 
 # 2. Field of View
 
@@ -333,6 +314,25 @@ P=
 $$
 
 The constants $A$ and $B$ are chosen so that the near and far planes map to the desired normalized depth range.
+
+---
+
+
+### Z mapping derivation
+
+$$
+\begin{pmatrix}
+A  & B \\
+-1 & 0
+\end{pmatrix}
+\begin{pmatrix}
+z & 1
+\end{pmatrix} =
+\begin{pmatrix}
+Az + B \\
+-z
+\end{pmatrix}
+$$
 
 ---
 
