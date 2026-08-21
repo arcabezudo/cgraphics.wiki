@@ -432,10 +432,7 @@ An important consequence of the perspective divide is that depth is mapped **non
 The resulting relationship is:
 
 $$
-z_{ndc}
-=======
-
--A-\frac{B}{z}
+z_{ndc} = -A-\frac{B}{z}
 $$
 
 The $1/z$ term means that equal distances in eye space do not receive equal amounts of depth-buffer precision.
