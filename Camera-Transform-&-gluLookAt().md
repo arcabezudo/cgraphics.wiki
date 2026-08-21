@@ -5,7 +5,10 @@
 
 The OpenGL function `gluLookAt()` defines the viewing camera. It is fundamental in how we see images. The camera is at eye, looking at center, with an up direction.
 
-Function call: `gluLookAt(eyex, eyey, eyez, centerx, centery, centerz, upx, downx, upz)`
+Function call: 
+```cpp
+gluLookAt(eyex, eyey, eyez, centerx, centery, centerz, upx, downx, upz)
+```
 
 #### How do we turn eye, center, and up into a camera/view matrix?
 
