@@ -254,7 +254,7 @@ $$
 
 ---
 
-# 6. Incorporating the Near and Far Planes
+## 6. Incorporating the Near and Far Planes
 
 The previous matrix correctly produces perspective in $x$ and $y$, but it does not yet correctly map depth.
 
@@ -289,10 +289,10 @@ The projection matrix therefore takes the form:
 $$
 P=
 \begin{bmatrix}
-\frac{1}{aspect} & 0 & 0 & 0\
-0 & 1 & 0 & 0\
-0 & 0 & A & B\
-0 & 0 & -\frac{1}{d} & 0
+\frac{1}{aspect} & 0 & 0            & 0 \\
+0                & 1 & 0            & 0 \\
+0                & 0 & A            & B \\
+0                & 0 & -\frac{1}{d} & 0
 \end{bmatrix}
 $$
 
