@@ -411,12 +411,10 @@ $$
 \boxed{
 P=
 \begin{bmatrix}
-\frac{1}{aspect} & 0 & 0 & 0\
-0 & 1 & 0 & 0\
-0 & 0 &
--\frac{f+n}{f-n} &
--\frac{2fn}{f-n}\
-0 & 0 & -1 & 0
+\frac{1}{aspect} & 0 & 0                & 0 \\
+0                & 1 & 0                & 0 \\
+0                & 0 & -\frac{f+n}{f-n} & -\frac{2fn}{f-n} \\
+0                & 0 & -1               & 0
 \end{bmatrix}
 }
 $$
@@ -575,21 +573,16 @@ The most important ideas to remember are:
 
 2. The perspective effect comes from dividing by depth:
 
-   $$
-   x' \propto \frac{x}{-z}
-   $$
+   $$x' = \frac{x}{-z}$$
 
-   $$
-   y' \propto \frac{y}{-z}
+   $$y' \sim \frac{y}{-z}
    $$
 
 3. `fovy` determines the **vertical** field of view.
 
 4. `aspect` is:
 
-   $$
-   \frac{width}{height}
-   $$
+   $$\frac{width}{height}$$
 
 5. `zNear` and `zFar` define the depth range of the viewing frustum.
 
