@@ -81,6 +81,22 @@ The important part is that **$(x)$ and $(y)$ are divided by $(z)$**.
 
 This is what causes distant objects to appear smaller.
 
+### OpenGL consideration
+
+In the OpenGL camera coordinate system, visible objects are located along the negative Z axis, so a point in front of the camera has:
+
+$$z < 0$$
+
+Therefore the z coordinate is negated.
+
+$$
+x'=-d\frac{x}{z}
+\qquad
+y'=-d\frac{y}{z}
+\qquad
+z'=-d
+$$
+
 ---
 
 ## Why Distance Makes Objects Smaller
