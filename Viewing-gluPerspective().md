@@ -212,6 +212,8 @@ $$
 y_{ndc} = -\frac{dy}{z}
 $$
 
+The perspective matrix transforms points from eye space into clip space. After the perspective divide, the result is in normalized device coordinates.
+
 This is the perspective effect: the projected coordinates depend on the point's distance from the camera.
 
 ---
