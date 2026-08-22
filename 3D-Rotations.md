@@ -71,19 +71,19 @@ The order of applying rotations matter in 3D rotations.
 
 Rotation by X then Y is not the same as Y then X.
 
-#### Arbitrary Rotation Formula (_axis angle rotations_)
+## Arbitrary Rotation Formula (_axis angle rotations_)
 
 There is several rotation formulas, we will discuss specifically rotation around an axis angle. More specifically we will use the Rodrigues' Formula.
 
-**Rodrigues' Rotation Formula**
+###  Rodrigues' Rotation Formula
+
+#### Vector Form
 
 Suppose:
 * v = vector you want to rotate
 * k = unit vector representing the axis of rotation 
    * (if k  is not unit vector, it should be normalized before using it in formula)
 * θ = angle of rotation
-
-
 
 $$\large V_{rot} = (1- \cos(\theta)) (V \cdot N)N + \cos(\theta)V + \sin(\theta)\mathbf{(N \times V)}$$
 
@@ -94,3 +94,9 @@ $$
 +
 \underbrace{\sin(\theta)(\mathbf{k}\times\mathbf{v})}_{\text{perpendicular component}}
 $$
+
+#### Matrix Form
+
+$[k]_{×}$ is skew-symmetric matrix.$
+
+$$\large R = I_{3x3} \cos\theta + (1 − \cos\theta)kk^{T} + [k]_{×}​sin\theta $$
