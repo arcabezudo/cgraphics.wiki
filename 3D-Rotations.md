@@ -97,6 +97,6 @@ $$
 
 #### Matrix Form
 
-$[k]_{×}$ is skew-symmetric matrix.$
+$[k]_{×}$ is skew-symmetric matrix.
 
 $$\large R = I_{3x3} \cos\theta + (1 − \cos\theta)kk^{T} + [k]_{×}​sin\theta $$
