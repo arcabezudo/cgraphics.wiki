@@ -1,3 +1,17 @@
+### Introduction
+
+First introduced by Silicon Graphics I in 1992. Currently maintained by Khronos Group.
+
+It is the precursor for other API's DirectX, WebGL, Java3D, Mesa 3D.
+
+Open Graphics Language is an API (& specification)
+* Portable software library (platform-independent)
+* Layer between programmer and graphics hardware
+* Uniform instruction set (hides different capabilities)
+
+OpenGL can fit in many places
+* between application and graphics system
+* between higher level API and graphics system
 
 
 ### Stack
