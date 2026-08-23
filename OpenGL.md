@@ -76,7 +76,7 @@ Your application
 
 <br>
 <div align="center">
-  <img width="800" alt="graphics-pipeline" src="https://github.com/user-attachments/assets/f5aa1a10-9c4f-4d16-9515-95b0e4abe456" /><p>
+  <img  width="800" alt="graphics-pipeline" src="https://github.com/user-attachments/assets/c680e3f2-019f-43fc-902a-0355ebc0eb11" /><p>
   <em>Figure 2: Illustrated rendering pipeline</em>
 </div>
 <br>
