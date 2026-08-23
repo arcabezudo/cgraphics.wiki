@@ -54,7 +54,7 @@ void reshape(int w, int h) {
 ```
 ```cpp
 /**
-* Defines what to do with mouse
+* Defines what to do with mouse click
 *
 * @param button which button was pressed
 * @param state if mouse is up or down
@@ -80,5 +80,31 @@ void mouse(int button, int state, int x, int y) {
     //send projection matrix to shader
     glutPostRedisplay(); // Redraw scene
   }
+}
+```
+
+```cpp
+/**
+* Defines what to do with mouse drag
+*
+* @param x location on screen during drag
+* @param y location on screen during drag
+*/
+void mousedrag(int x, int y) {
+  int yloc = y - mouseoldy; // we will use the y coord to zoom in/out
+  
+  eyeloc += 0.005*yloc;
+  if (eyeloc < 0) eyeloc = 0.0;
+  mouseoldy = y;
+
+  /* set the eye location*/
+  modelview = glm::lookAt(
+                    glm::vec3(0, -eyeloc, eyeloc),
+                    glm::vec3(0, 0, 0),
+                    glm::vec3(0, 1, 1));
+  
+  glUniformMatrix4fv(modelviewPos, 1, GL_FALSE, &modelview[0][0];
+  //send projection matrix to shader
+  glutPostRedisplay(); // Redraw scene
 }
 ```
