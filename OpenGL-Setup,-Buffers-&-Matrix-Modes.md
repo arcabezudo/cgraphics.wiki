@@ -71,6 +71,39 @@ Use C++ STL templates and GLM to make stacks as needed.
 
 ```cpp
 stack <mat4> modelview; 
-glm::mat4 I(1.0f) // Identity Matrix
+glm::mat4 I(1.0f); // Identity Matrix
 modelview.push(I);
+```
+
+#### Notes
+Convention: camera points at origin, pointing at the -z direction. 
+  * (in general this is assumed, but you could always define camera to world coordinates or somewhere else interesting in the scene)
+
+transformations move objects relative to camera
+
+GLM matrices are column-major and right-multiply top of stack.
+
+---
+#### Basic Init code for Viewing
+
+```cpp
+#include <GL/glut.h> //also <GL/glew.h>; <GLUT/glut.h> for Mac OS
+#include <stdlib.h> //also stdio.h, assert.h, glm, others
+
+int mouseoldx, mouseoldy; // for mouse motions
+GLFfloat eyeloc = 2.0; // Where to look from; initially 0, -2, 2
+glm::mat4 projection, modelview; // The mvp matrices
+
+void init (void) {
+/* select clearing color */
+  glClearColor(0.0, 0.0, 0.0, 0.0);
+/* initalize viewing matrices */
+  projection = glm::mat4(1.0f); // Identity Matrix
+  modelview = glm::lookAt(
+        glm::vec3(0, -eyeloc, eyeloc),
+        glm::vec3(0, 0,       0),
+        glm::vec3(0, 1,       1);
+
+// .... more to come later to setup Geometry and shaders
+}
 ```
