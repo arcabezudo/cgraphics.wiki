@@ -63,9 +63,9 @@ void reshape(int w, int h) {
 */
 void mouse(int button, int state, int x, int y) {
   if (button == GLUT_LEFT_BUTTON {
-    if (state == GLUT_UP) {//Do nothing}
+    if (state == GLUT_UP) { /*Do nothing*/ }
     else if (state == GLUT_DOWN) {
-      mouseoldx = x ; mouseoldy = y;  //so we can move with respect to x, y
+      mouseoldx = x ; mouseoldy = y;  // so we can move with respect to x, y
     }
   }
   else if (button == GLUT_RIGHT_BUTTON && state == GLUT_DOWN) {
@@ -79,5 +79,6 @@ void mouse(int button, int state, int x, int y) {
     glUniformMatrix4fv(modelviewPos, 1, GL_FALSE, &modelview[0][0];
     //send projection matrix to shader
     glutPostRedisplay(); // Redraw scene
+  }
 }
 ```
