@@ -42,13 +42,14 @@ Given:
 We can accomplish this by constructing three mutually perpendicular unit vectors: $\mathbf{W}, \mathbf{U},$ and $\mathbf{V}$
 
 * $\mathbf{W}$ and $\mathbf{U}$ are not orthogonal or unit norm.
-* We need to find a third Vector, $\mathbf{U}$
+* We need to find a third Vector, $\mathbf{V}$
+* Remember! The result of cross product is a vector perpendicular to both original vectors.
 
 1. Normalize the primary direction by turning $\mathbf{A}$ into a unit vector:
 
 $$\mathbf{W} = \frac{\mathbf{A}}{|\mathbf{A}|}$$
 
-2. Construct the perpendicular direction. Find $\mathbf{U}$
+2. Construct the perpendicular direction, Find $\mathbf{U}$.
 
 $$\mathbf{U} = \frac{\mathbf{B} \times \mathbf{W}}{|\mathbf{B} \times \mathbf{W}|}$$
 
