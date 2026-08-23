@@ -14,7 +14,7 @@ gluPerspective(fovy, aspect, zNear, zFar);
 
 The four parameters describe the viewing volume:
 
-* **`fovy`** — vertical field of view, measured in degrees.
+* **`fovy`** — vertical field of view, measured in degrees. (must covert to radians.  `radians = degrees / (180 * pi)`
 * **`aspect`** — width-to-height ratio of the projection plane. (viewport width / viewport height)
 * **`zNear`** — distance to the near clipping plane.
 * **`zFar`** — distance to the far clipping plane.
