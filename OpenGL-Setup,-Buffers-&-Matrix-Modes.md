@@ -53,3 +53,24 @@ int main(int argc, char** argv {
   return 0; 
 }
 ```
+### Viewing in OpenGL
+
+#### Viewing consists of two parts:
+1. Object Positioning - need to position the object correctly in the scene
+   1. model position -  have the object in coordinates, now want to translate, rotate it, scale it, to position it correctly in the world.
+   2. view transformation - camera and what orientation it has so it can view the objects in scene.
+   * Model View Transformation Matrix or mvt
+2. View Projection
+   * Take the 3d world and project it based on the camera to a 2d image
+
+Together they are known as Model View Projection or mvp
+
+In OpenGL Matrix stacks are used where we `push` and `pop` matrixes on the stacks..
+
+Use C++ STL templates and GLM to make stacks as needed.
+
+```cpp
+stack <mat4> modelview; 
+glm::mat4 I(1.0f) // Identity Matrix
+modelview.push(I);
+```
