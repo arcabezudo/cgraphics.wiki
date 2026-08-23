@@ -51,3 +51,4 @@ Your application
 │  Hardware       │
 └─────────────────┘
 ```
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/b8b3be27-8fe6-439d-8ab9-dc3a4789fc18" />
