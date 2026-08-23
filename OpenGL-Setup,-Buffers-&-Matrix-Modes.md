@@ -38,6 +38,7 @@ int main(int argc, char** argv {
   glutCreateWindow ("Simple Demo with Shaders");
   glewInit(); //GLEW related stuff for non-Apple systems
   init (); //Always initialize first
+
   // Now define callbacks and functions for various tasks
   glutDisplayFunc(display); // displays the scene
   glutReshapeFunc(reshape); // reshape the window if we try to change the size of window
