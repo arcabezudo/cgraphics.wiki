@@ -13,6 +13,12 @@ Triangles
 
 More complex primitives, sphere, teapot, cube... were available via GLUT. These must be converted into triangles before use.
 
+<br>
+<div align="center">
+  <img width="450" alt="image" src="https://github.com/user-attachments/assets/dad0be57-57d1-4cf6-b245-3ddf00dd66f5" /><p>
+  <em>Figure 1</em>
+</div>
+
 ### Vertex Array Objects
 
 
