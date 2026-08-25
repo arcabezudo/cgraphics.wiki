@@ -1,10 +1,49 @@
-### Geometry
+### Primitives
+
+
 Points - stored in Homogenous coordinates, `GL_POINTS`
 
 Line Segments `GL_LINES`, also `GL_LINE_STRIP`, `GL_LINE_LOOP`
 
-Triangles `GL_TRIANGLES`, also `GL_TRIANGLE_STRIP`, `GL_TRIANGLE_FAN`
+Triangles
+*  `GL_TRIANGLES`
+* Triangle Strip - `GL_TRIANGLE_STRIP`
+* Triange Flan - `GL_TRIANGLE_FAN`
 
-More complex primitives, sphere, teapot, cube... are available via GLUT. These must be converted into triangles before use.
+
+More complex primitives, sphere, teapot, cube... were available via GLUT. These must be converted into triangles before use.
+
+### Vertex Array Objects
 
 
+#### Example: A Floor specification
+
+```cpp
+const GLfloat floorverts [4][3] = {
+  { 0.5,  0.5, 0.0},
+  {-0.5,  0.5, 0.0},
+  {-0.5, -0.5, 0.0},
+  {0.5,  -0.5, 0.0},
+};
+const GLfloat floorcol [4][3] = {
+  {1.0, 0.0, 0.0},
+  {0.0, 1.0, 0.0},
+  {0.0, 0.0, 1.0},
+  {1.0, 1.0, 1.0},
+};
+const GLubyte floorindices [1][6] = { {0, 1, 2, 0, 2, 3} }; // triangles
+
+const GLfloat floorverts2 [4][3] = {
+  { 0.5,  0.5, 1.0},
+  {-0.5,  0.5, 1.0},
+  {-0.5, -0.5, 1.0},
+  { 0.5, -0.5, 1.0},
+};
+const GLfloat floorcol2 [4][3] = {
+  {1.0, 0.0, 0.0},
+  {1.0, 0.0, 0.0},
+  {1.0, 0.0, 0.0},
+  {1.0, 0.0, 0.0},
+};
+const GLubyte floorindices2 [1][6] = { {0, 1, 2, 0, 2, 3} }; // triangles
+```
