@@ -1,5 +1,9 @@
 ### Buffers
- When drawing in OpenGL we write to some buffer. Most simply the front and depth buffer, but there are several.
+ When drawing in OpenGL we write the data to a **vertex buffer**.
+
+ A buffer or memory buffer is an array of bytes. When writing to it, we can push bytes into memory. Because vertex buffer is tied to OpenGL, this means the buffer is in the GPU, on the VRAM (Video RAM).
+
+The two commonly used buffers are the front and depth buffer, but there are several.
 
 1. Color Buffers:
    1. Front Buffer
@@ -107,3 +111,8 @@ void init (void) {
 // .... more to come later to setup Geometry and shaders
 }
 ```
+
+#### State Machine  (move this section?)
+
+OpenGL operates like a state machine.
+
