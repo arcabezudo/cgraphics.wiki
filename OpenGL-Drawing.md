@@ -84,3 +84,23 @@ void deleteBuffers() {
   glDeleteBuffers(numperobjects*numobjects, buffers);
 }
 ```
+
+#### Initialize Buffers
+
+```cpp
+void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors, GLint sizecol, GLubyte * indices, GLint sizeind, GLenum type) {
+  int offset = object * numperobj;
+  glBindVertexArray(VAOs[object]);
+  glBindbuffer(GL_ARRAY_BUFFER[Vertices+offset]);
+  glBufferData(GL_ARRAY_BUFFER, sizevert, vertices, GL_STATIC_DRAW);
+  // Use layout location 0 for the vertices
+  glEnableVertexAttribArray(0);
+  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(GLfloat), 0);
+  glBindbuffer(GL_ARRAY_BUFFER[Colors+offset]);
+  glBufferData(GL_ARRAY_BUFFER, sizecol, colors, GL_STATIC_DRAW);
+  // Use layout location 1 for the colors
+  glEnableVertexAttribArray(1);
+
+
+} 
+```
