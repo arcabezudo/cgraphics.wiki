@@ -81,6 +81,6 @@ Your application
 </div>
 <br>
 
-### State Machine  (move this section?)
+### State Machine
 
 OpenGL operates like a state machine.
