@@ -19,8 +19,6 @@ More complex primitives, sphere, teapot, cube... were available via GLUT. These 
   <em>Figure 1: Three vertices connected to create a triangle</em>
 </div>
 
-### Vertex Array Objects
-
 
 #### Example: A Floor specification
 
@@ -58,4 +56,20 @@ const GLfloat floorcol2 [4][3] = {
   {1.0, 0.0, 0.0},
 };
 const GLubyte floorindices2 [1][6] = { {0, 1, 2, 0, 2, 3} }; // triangles
+```
+
+#### Vertex Array Objects
+
+```cpp
+const int numobjects = 2;   // number of objects for buffer
+const int numperobject = 3; // vertices, colors, indices
+GLuint VAOs[numobjects];    // Instantiate A Vertex Array Object with appropriate amount of objects
+GLuint buffers[numperobj * numobjects]; // List of buffers, stores geometric data
+GLuint objects[numobjects]; // For each object
+GLenum PrimType[numobjects]; // Primitive Type
+GLsize NumElements[numobjects]; // Number of geometric elements
+
+// Floor Geometry is specified with a vertex array
+enum {Vertices, Colors, Elements}; // For arrays for object
+enum {FLOOR, FLOOR2}; // For objects, for the floor
 ```
