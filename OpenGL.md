@@ -80,3 +80,7 @@ Your application
   <em>Figure 2: Illustrated rendering pipeline</em>
 </div>
 <br>
+
+### State Machine  (move this section?)
+
+OpenGL operates like a state machine.
