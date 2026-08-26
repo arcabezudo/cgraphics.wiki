@@ -77,7 +77,8 @@ enum {FLOOR, FLOOR2}; // For objects, for the floor
 
 // creates buffer objects for later use //
 glGenVertexArrays(numobjects, VAOs); // create unique identifiers
-glGenBuffers(numperobject*numobjects, buffers); 
+// generates buffers and ids
+glGenBuffers(numperobject*numobjects, buffers); // buffers list will be populated with 6 IDS
 
 void deleteBuffers() {
   glDeleteVertexArrays(numobjects, VAOs);
