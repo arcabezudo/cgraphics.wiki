@@ -113,3 +113,19 @@ void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors,
 
 } 
 ```
+
+```cpp
+void drawobject(GLuint object) {
+  glBindVertexArray(VAOs[object]);
+  glDrawElements(PrimType[object], NumElems[object], GL_UNSIGNED_BYTE, 0);
+  glBindVertexArray(0);
+}
+
+void display(void) {
+  glClear (GL_COLOR_BUFFER_BIT):
+  drawobject(FLOOR);
+  drawobject(FLOOR2);
+  glFlush();
+  // start processing buffered OpenGL commands.
+}
+```
