@@ -114,6 +114,8 @@ void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors,
 } 
 ```
 
+#### Draw Vertex Object
+
 ```cpp
 void drawobject(GLuint object) {
   glBindVertexArray(VAOs[object]);
