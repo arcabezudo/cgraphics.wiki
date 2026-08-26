@@ -88,7 +88,9 @@ void deleteBuffers() {
 #### Initialize Buffers
 
 ```cpp
-void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors, GLint sizecol, GLubyte * indices, GLint sizeind, GLenum type) {
+void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors, 
+                GLint sizecol, GLubyte * indices, GLint sizeind, GLenum type) {
+  
   int offset = object * numperobj;
   glBindVertexArray(VAOs[object]);
   glBindbuffer(GL_ARRAY_BUFFER[Vertices+offset]);
@@ -100,6 +102,13 @@ void initobject(GLuint object, GLfloat * vert, GLint sizevert, GLfloat * colors,
   glBufferData(GL_ARRAY_BUFFER, sizecol, colors, GL_STATIC_DRAW);
   // Use layout location 1 for the colors
   glEnableVertexAttribArray(1);
+  glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(GLfloat), 0);
+  glBindbuffer(GL_ELEMENT_ARRAY_BUFFER[Elementss+offset]);
+  glBufferData(GL_ELEMENT_ARRAY_BUFFER, sizeindices, indices, GL_STATIC_DRAW);
+  PrimType[object] =  type;
+  NumElems[object] = sizeindices;
+  // prevent further modificaton of this VAO by unbinding it
+  glBindVertexArray(0);
 
 
 } 
