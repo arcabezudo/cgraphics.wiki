@@ -111,8 +111,3 @@ void init (void) {
 // .... more to come later to setup Geometry and shaders
 }
 ```
-
-#### State Machine  (move this section?)
-
-OpenGL operates like a state machine.
-
