@@ -22,6 +22,15 @@ More complex primitives, sphere, teapot, cube... were available via GLUT. These 
 
 #### Example: A Floor specification
 
+1 ______________ 0
+  |            / 
+  |         /  |
+  |      /     |
+  |   /        |
+  |/           |
+2 -------------- 3
+
+
 ```cpp
 
 // specifies the vertices to be used to create the floor plate. one vertex for each corner
