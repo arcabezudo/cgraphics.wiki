@@ -4,12 +4,15 @@ $$  \text{create shader (Vertex and Fragment) --> compile shader ->> Attach Shad
 
 Shaders are compiled at runtime. The GPU runs the shader program. 
 
-### Shader Initialization
+### Graphics Program Initialization
+
+* a code snippet of the `init()` function for a graphics program
 
 ```cpp
 #include "shaders.h"
 
-GLuint vertex shader, fragmentshader, shaderprogram;
+void init (void) {
+    GLuint vertex shader, fragmentshader, shaderprogram;
     
     // Initialization in init() for Drawing
     glVertexArrays(numobjects, VAOs);
@@ -23,9 +26,10 @@ GLuint vertex shader, fragmentshader, shaderprogram;
     vertexshader = initshaders(GL_VERTEX_SHADER, "shaders/nop.vert");
     fragmentshader = initshaders(GL_FRAGMENT_SHADER, "shaders/nop.frag");
     shaderprogram = initprogram(vertexshader, fragmentshader);
+}
 ```
 
-### Shader Init and Compile
+### Shader Initialization and Compile
 
 ```cpp
 GLuint initshaders (GLenum type, const char *filename) {
