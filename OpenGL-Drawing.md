@@ -22,15 +22,6 @@ More complex primitives, sphere, teapot, cube... were available via GLUT. These 
 
 #### Example: A Floor specification
 
-1 ______________ 0
-  |            / 
-  |         /  |
-  |      /     |
-  |   /        |
-  |/           |
-2 -------------- 3
-
-
 ```cpp
 
 // specifies the vertices to be used to create the floor plate. one vertex for each corner
@@ -66,12 +57,21 @@ const GLfloat floorcol2 [4][3] = {
 };
 const GLubyte floorindices2 [1][6] = { {0, 1, 2, 0, 2, 3} }; // triangles
 ```
+```
+1 ______________ 0
+  |            / 
+  |         /  |
+  |      /     |
+  |   /        |
+  |/           |
+2 -------------- 3
+```
 
 #### Vertex Array Objects
 
 ```cpp
 const int numobjects = 2;   // number of objects for buffer
-const int numperobject = 3; // vertices, colors, indices
+const int numperobject = 3; // The number of vertices, colors, indices per object
 GLuint VAOs[numobjects];    // Instantiate A Vertex Array Object with appropriate amount of objects
 GLuint buffers[numperobj * numobjects]; // List of buffers, stores geometric data
 GLuint objects[numobjects]; // For each object, stores object IDs
@@ -85,9 +85,9 @@ enum {FLOOR, FLOOR2}; // For objects, for the floor
 //...
 
 // generate vertex array object //
-glGenVertexArrays(numobjects, VAOs); // creates unique identifiers that will be stored in VAOs
+glGenVertexArrays(numobjects, VAOs); // creates unique VAO names/identifiers that will be stored in the second parameter (VAOs)
 // generates buffers and ids
-glGenBuffers(numperobject*numobjects, buffers); // buffers list will be populated with 6 IDS
+glGenBuffers(numperobject*numobjects, buffers); // buffers/Buffer Array Object will be populated with 6 unique names/IDS
 
 void deleteBuffers() {
   glDeleteVertexArrays(numobjects, VAOs);
