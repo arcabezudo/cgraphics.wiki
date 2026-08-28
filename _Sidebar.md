@@ -17,4 +17,5 @@
 17 - [OpenGL Setup, Buffers & Matrix Modes](OpenGL-Setup,-Buffers-&-Matrix-Modes)\
 18 - [Window System Interaction](Window-System-Interaction)\
 19 - [OpenGL Drawing](OpenGL-Drawing)\
-20 - [OpenGL Shading Lighting](OpenGL-Shading-Lighting)
+20 - [OpenGL Shading Initialization](OpenGL-Shading-Initialization)\
+21 - [OpenGL Shader Lighting](OpenGL-Shader-Lighting)
