@@ -1,5 +1,8 @@
 ### Shader Setup
 
+$$  \text{create shader (Vertex and Fragment) --> compile shader ->> Attach Shader to program -->> Link Program -->> Use program}$$
+
+Shaders are compiled at runtime. The GPU runs the shader program. 
 
 ### Shader Initialization
 
@@ -20,4 +23,44 @@ GLuint vertex shader, fragmentshader, shaderprogram;
     vertexshader = initshaders(GL_VERTEX_SHADER, "shaders/nop.vert");
     fragmentshader = initshaders(GL_FRAGMENT_SHADER, "shaders/nop.frag");
     shaderprogram = initprogram(vertexshader, fragmentshader);
+```
+
+### Shader Init and Compile
+
+```cpp
+GLuint initshaders (GLenum type, const char *filename) {
+    // Using GLSL shaders
+    GLuint shader = glCreateShader(type); GLint compiled; // create variable to store shader
+    string str = textFileRead(filename);                  // read shader from file to string
+    const GLchar * cstr = str.c_str();                    // create pointer to shader
+    glShaderSource(shader, 1, &cstr, NULL);               // tell opengl where shader source is
+    glCompileShader(shader);                              // compile shader
+    glGetShaderiv(shader, GL_COMPILE_STATUS, &compiled);  // check if shaders compiled
+    if (!compiled) {
+        shadererrors(shader);
+        throw 3;
+    } else {
+       cout<<"Shader compiled successfully." << endl;
+    return shader;
+}
+```
+
+### Shader Linking
+
+```cpp
+GLuint initprogram (GLuint vertexshader, GLuint fragmentshader) {
+    GLuint program = glCreateProgram();                 // create a new program
+    GLint linked;                                           
+    glAttachShader(program, vertexshader);              // Attach vertex shader to program 
+    glAttachShader(program, fragmentshader);            // Attach fragment shader to program
+    glLinkProgram(program);                             // Link the program
+    glGetProgramiv(program, GL_LINK_STATUS, &linked);   // check if program linked successfully
+    if(linked) glUseProgram(program);
+    else (
+        programerrors(program);
+        throw 4;
+    }
+    cout<<"Shader program successfully attached and linked." << endl;
+    return program;
+}
 ```
