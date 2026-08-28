@@ -68,3 +68,40 @@ GLuint initprogram (GLuint vertexshader, GLuint fragmentshader) {
     return program;
 }
 ```
+
+### Shader Code example
+
+* Vertex shader
+```
+// Do not modify version directive to anything older
+# version 330 core
+
+// shader inputs
+layout (location = 0) in vec3 position;
+layout (location = 0) in vec3 color;
+
+// shader outputs
+out vec3 Color;
+
+// uniform variables
+uniform mat4 modelview;
+uniform mat4 projection;
+
+void main() {
+    gl_Position = projection * modelview * vec4(position. 1.0f);
+    Color = color; // Forwards color to fragment shader
+}
+```
+* Fragment shader
+```
+# version 330 core
+
+in vec3 color;
+// Uniform variables (none)
+
+// Output
+out vec4 fragColor;
+void main (void) {
+    fragColor = vec4(Color, 1.0f);
+}
+```
