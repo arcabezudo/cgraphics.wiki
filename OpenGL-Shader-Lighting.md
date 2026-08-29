@@ -60,6 +60,7 @@ Colors normalized 0 to 1 range in OpenGL
 
 ### Gouraud Shading
 
+<br>
 <div align="center">
   <img width="361" height="360" alt="image" src="https://opengl-notes.readthedocs.io/en/latest/_images/gouraud-animation.gif" /><p>
   <em>Figure 3: Specular Highlights at vertices </em>
