@@ -58,7 +58,10 @@ Colors normalized 0 to 1 range in OpenGL
 **OpenGL 3** has two shading models made available. Flat and Smooth. Other techniques must be implemented.
 
 
+
 ### Gouraud Shading
+
+Note: This section discuss the operations that happen in rasterization at high level. This is to understand the inner workings of rasterization. But normally, in a standard pixel/vertex shader, we simply give colors for $I_1, \ I_2, and \ I_3$ and the OpenGL rasterizer will do the interpolation. 
 
 <br>
 <div align="center">
