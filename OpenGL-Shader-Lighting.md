@@ -49,7 +49,7 @@ Colors normalized 0 to 1 range in OpenGL
 </div>
 
 * Flat — Entire face has a single color(normal) from one vertex
-* Gouraud or smooth — Colors/lighting per-vertex, interpolate colors across triangles
+* Gouraud or smooth — Calculate colors/lighting per-vertex, interpolate colors across triangles
 * Phong — calculates colors/lighting per-pixel (in the fragment shader) for smooth, accurate highlights.
 * Cel(Toon) Shading — Replaces smooth gradients with solid, quantized color steps for a cartoon look.
 * Rim Shading — Brightens the outer edges of an object as the surface turns away from the viewer.
@@ -57,15 +57,31 @@ Colors normalized 0 to 1 range in OpenGL
 
 **OpenGL 3** has two shading models made available. Flat and Smooth. Other techniques must be implemented.
 
+### Interpolation
 
+**Interpolation** - estimating the value between two or more known values. 
+* Interpolation is how the GPU carries information from the vertices of a triangle across the triangles surface.
 
 ### Gouraud Shading
 
 Note: This section discuss the operations that happen in rasterization at high level. This is to understand the inner workings of rasterization. But normally, in a standard pixel/vertex shader, we simply give colors for $I_1, \ I_2, and \ I_3$ and the OpenGL rasterizer will do the interpolation. 
 
-Interpolation - estimating the value between two or more known values. 
-Interpolation is how the GPU carries information from the vertices of a triangle across the triangles surface.
 
+#### flow chart
+```
+Vertex
+  ↓
+Vertex Shader
+  ├─ calculate normal
+  ├─ calculate lighting
+  └─ produce vertex color
+        ↓
+Rasterizer
+  └─ interpolate vertex colors
+        ↓
+Fragment Shader
+  └─ receive interpolated color
+```
 
 $$ I_a = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
 $$ I_b = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
@@ -77,19 +93,29 @@ $$ I_b = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
   <em>Figure 3: Specular Highlights at vertices </em>
 </div>
 
-#### Phong Illumination Model
-
-Used in materials that have highlights like Specular or glossy materials.
-* polished floors, glossy paint, whiteboards
-
-Highlights behavior different depending on the material type
-* plastics - highlight is color of light source
-* metals - highlights depend on surface color
 
 ### Phong Shading
 
-first interpolate the normals, not the colors
-calculate the lighting at each pixel based on the interpolated normal.
+Rasterizer interpolates the normals, not the colors
+
+calculates the lighting at each pixel based on the interpolated normal.
+
+#### flow chart
+```
+Vertex
+  ↓
+Vertex Shader
+  ├─ calculate/transform normal
+  └─ pass normal to rasterizer
+        ↓
+Rasterizer
+  └─ interpolate normals
+        ↓
+Fragment Shader
+  └─ calculate lighting using interpolated normal
+        ↓
+      color
+```
 
 ### Vertex Shader Example
 ```cpp
@@ -117,3 +143,11 @@ void main() {
     texcoord = vec2(o.o, o.o); // Default value just to prevent errors
     if (istex ! = 0) { texcoord = texCoords; }
 ```
+#### Phong Illumination Model
+
+Used in materials that have highlights like Specular or glossy materials.
+* polished floors, glossy paint, whiteboards
+
+Highlights behavior different depending on the material type
+* plastics - highlight is color of light source
+* metals - highlights depend on surface color
