@@ -101,4 +101,8 @@ uniform int istex;
 
 void main() { 
     gl_Position = projection * modelview * vec4(position, 1.0f);
+    mynormal = mat3(transpose(inverse(modelview)) * normal;
+    myvertex = modelview * vec4(position, 1.0f);
+    texcoord = vec2(o.o, o.o); // Default value just to prevent errors
+    if (istex ! = 0) { texcoord = texCoords; }
 ```
