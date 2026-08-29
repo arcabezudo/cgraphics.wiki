@@ -65,3 +65,40 @@ Colors normalized 0 to 1 range in OpenGL
   <img width="361" height="360" alt="image" src="https://opengl-notes.readthedocs.io/en/latest/_images/gouraud-animation.gif" /><p>
   <em>Figure 3: Specular Highlights at vertices </em>
 </div>
+
+#### Phong Illumination Model
+
+Used in materials that have highlights like Specular or glossy materials.
+* polished floors, glossy paint, whiteboards
+
+Highlights behavior different depending on the material type
+* plastics - highlight is color of light source
+* metals - highlights depend on surface color
+
+### Phong Shading
+
+first interpolate the normals, not the colors
+calculate the lighting at each pixel based on the interpolated normal.
+
+### Vertex Shader Example
+```cpp
+#version 330
+
+// Inputs
+layout (location = 0) in vec3 position;
+layout (location =1) in vec3 normal;
+layout (location = 2) in vec2 texCoords;
+
+// Extra outputs
+out vec4 myvertex;
+out vec3 mynormal;
+out vec3 texcoord;
+
+// Uniform variables
+uniform mat4 projection;
+uniform mat4 modelview;
+uniform int istex;
+
+void main() { 
+    gl_Position = projection * modelview * vec4(position, 1.0f);
+```
