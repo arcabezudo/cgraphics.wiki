@@ -63,6 +63,14 @@ Colors normalized 0 to 1 range in OpenGL
 
 Note: This section discuss the operations that happen in rasterization at high level. This is to understand the inner workings of rasterization. But normally, in a standard pixel/vertex shader, we simply give colors for $I_1, \ I_2, and \ I_3$ and the OpenGL rasterizer will do the interpolation. 
 
+Interpolation - estimating the value between two or more known values. 
+Interpolation is how the GPU carries information from the vertices of a triangle across the triangles surface.
+
+
+$$ I_a = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
+$$ I_b = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
+
+
 <br>
 <div align="center">
   <img width="361" height="360" alt="image" src="https://opengl-notes.readthedocs.io/en/latest/_images/gouraud-animation.gif" /><p>
