@@ -62,6 +62,18 @@ Colors normalized 0 to 1 range in OpenGL
 **Interpolation** - estimating the value between two or more known values. 
 * Interpolation is how the GPU carries information from the vertices of a triangle across the triangles surface.
 
+#### Linear Interpolation
+
+$$ \mathbf{V(t) = (1-t)V_0 + \ tV_1​​} $$
+
+#### Interpolation across a triangle
+
+Barycentric coordinate
+
+$$ \mathbf{V = αV_0 + \ βV_1​ + \ γV_2​} $$
+
+During rasterization, the GPU uses the positions of the triangle's vertices to determine interpolation weights for each fragment. Vertex attributes marked for interpolation, such as colors and normals, are then interpolated for those fragments.
+
 ### Gouraud Shading
 
 Note: This section discuss the operations that happen in rasterization at high level. This is to understand the inner workings of rasterization. But normally, in a standard pixel/vertex shader, we simply give colors for $I_1, \ I_2, and \ I_3$ and the OpenGL rasterizer will do the interpolation. 
@@ -84,8 +96,8 @@ Fragment Shader
 ```
 
 $$ I_a = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
-$$ I_b = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
-
+$$ I_b = \frac{I_1(y_s - y_3) + I_3(y_1 - Y_s)}{y_1-Y_3} $$
+$$ I_p = \frac{I_a(x_b - x_p) + I_b(x_p - x_a)}{x_b-x_a} $$
 
 <br>
 <div align="center">
