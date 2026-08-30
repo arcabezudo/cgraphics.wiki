@@ -95,6 +95,8 @@ Fragment Shader
   └─ receive interpolated color
 ```
 
+Interpolation Formula:
+
 $$ I_a = \frac{I_1(y_s - y_2) + I_2(y_1 - Y_s)}{y_1-Y_2} $$
 $$ I_b = \frac{I_1(y_s - y_3) + I_3(y_1 - Y_s)}{y_1-Y_3} $$
 $$ I_p = \frac{I_a(x_b - x_p) + I_b(x_p - x_a)}{x_b-x_a} $$
