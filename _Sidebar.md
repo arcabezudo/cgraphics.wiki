@@ -19,4 +19,4 @@
 19 - [OpenGL Drawing](OpenGL-Drawing)\
 20 - [OpenGL Shader Initialization](OpenGL-Shader-Initialization)\
 21 - [OpenGL Shader Intro & Technique](OpenGL-Shader-Intro-&-Technique)\
-21 - [OpenGL Shader Lighting](OpenGL-Shader-Lighting)
+21 - [OpenGL Lighting & Shading](OpenGL-Lighting-&-Shading)
