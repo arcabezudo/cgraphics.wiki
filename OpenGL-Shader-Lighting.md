@@ -129,6 +129,19 @@ Fragment Shader
       color
 ```
 
+#### Phong Illumination Model
+
+Used in materials that have highlights like Specular or glossy materials.
+* polished floors, glossy paint, whiteboards
+
+Highlights behavior different depending on the material type
+* plastics - highlight is color of light source
+* metals - highlights depend on surface color
+
+Phong Shading and Phong Illumination combine together is the appropriate way to produce highlights
+
+`Note: In modern OpenGL we can write a fragment shader that will give us perfect Phong Shading`
+
 ### Vertex Shader Example
 ```cpp
 #version 330
@@ -155,11 +168,4 @@ void main() {
     texcoord = vec2(o.o, o.o); // Default value just to prevent errors
     if (istex ! = 0) { texcoord = texCoords; }
 ```
-#### Phong Illumination Model
 
-Used in materials that have highlights like Specular or glossy materials.
-* polished floors, glossy paint, whiteboards
-
-Highlights behavior different depending on the material type
-* plastics - highlight is color of light source
-* metals - highlights depend on surface color
