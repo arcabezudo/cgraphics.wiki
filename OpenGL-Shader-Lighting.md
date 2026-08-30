@@ -103,7 +103,7 @@ $$ I_p = \frac{I_a(x_b - x_p) + I_b(x_p - x_a)}{x_b-x_a} $$
 
 Gouraud shading usefuly only when we have relatively smooth shading effects, mostly for diffuse shading.
 
-Prior to the advent of fragment shaders, Gouraud shading was also needed to create specular highlights. Tesselate model into many triangles so relevant to the size of the triangles, the shading was still smooth. _See Figure 3_
+Prior to the advent of fragment shaders(and therefore Phong shading), Gouraud shading was also needed to create specular highlights. Tesselate model into many triangles so relevant to the size of the triangles, the shading was still smooth. _See Figure 3_
 
 <br>
 <div align="center">
@@ -144,9 +144,11 @@ Highlights behavior different depending on the material type
 * plastics - highlight is color of light source
 * metals - highlights depend on surface color
 
+Blurred reflections of the light source.
+
 Phong Shading and Phong Illumination combine together is the appropriate way to produce highlights
 
-`Note: In modern OpenGL we can write a fragment shader that will give us perfect Phong Shading`
+_Note: In modern OpenGL we can write a fragment shader that will give us perfect Phong Shading_
 
 ### Vertex Shader Example
 ```cpp
