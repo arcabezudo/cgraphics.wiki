@@ -30,5 +30,6 @@ Ambient, Diffuse, Specular, Emmissive
 
 <br>
 <div align="center">
-  <img width="1086" alt="phongIllumination" src="https://github.com/user-attachments/assets/4a02818d-8fea-4c02-bd4c-270f2ee4aa5c" />
+  <img width="1086" alt="phongIllumination" src="https://github.com/user-attachments/assets/4a02818d-8fea-4c02-bd4c-270f2ee4aa5c" /><p>
+  <em>Figure 1: visual illustration of phong components</em>
 </div>
