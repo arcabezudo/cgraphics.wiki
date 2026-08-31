@@ -26,6 +26,12 @@ The property of a material effects how an object reflects light.
 
 Ambient, Diffuse, Specular, Emmissive
 
+### Terms
+
+  * Emmissive
+  * Ambient 
+  * Diffuse
+
 ## Phong Reflection (Illumination) Revisited
 
 <br>
