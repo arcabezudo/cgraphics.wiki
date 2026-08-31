@@ -35,8 +35,15 @@ Ambient, Diffuse, Specular, Emmissive
 
 ## Phong Reflection (Illumination) Revisited
 
+First proposed in 1970s. In modern day there are more accurate ways of doing physical based reflections, but it is still commonly used.
+
+It is a simple way for view-dependent highlights, not physically based.
+
 <br>
 <div align="center">
   <img width="1086" alt="phongIllumination" src="https://github.com/user-attachments/assets/4a02818d-8fea-4c02-bd4c-270f2ee4aa5c" /><p>
   <em>Figure 1: visual illustration of phong components</em>
 </div>
+
+Phong Formula
+
