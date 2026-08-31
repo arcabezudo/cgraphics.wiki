@@ -29,6 +29,5 @@ Ambient, Diffuse, Specular, Emmissive
 ## Phong Reflection (Illumination) Revisited
 
 <br>
-<div align="center">
+
   <img width="2172" alt="phongIllumination" src="https://github.com/user-attachments/assets/4a02818d-8fea-4c02-bd4c-270f2ee4aa5c" />
-</div>
