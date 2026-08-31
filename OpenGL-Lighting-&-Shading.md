@@ -31,6 +31,7 @@ Ambient, Diffuse, Specular, Emmissive
   * Emmissive
   * Ambient 
   * Diffuse
+  * Specular
 
 ## Phong Reflection (Illumination) Revisited
 
